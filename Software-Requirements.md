@@ -1,30 +1,105 @@
-# REQUIREMENTS
-## The Goal of the Project
-* Targeting Students ("Frontend users")
-* Catering to Administrators ("Backend system for probably UG Office/professors?")
+#SOFTWARE REQUIREMENTS
+##The Goal of the Project
+Our project aims to **offer visualizations of data** (such as module demand, module demand history) and **simulations of data changes** (such as changes to class size, the dismounting of a module, changes to module prerequisites) to Module Administrators, so that it can **help them to plan modules more efficiently and conveniently**.
 
-Which part will we be doing? (affects the project requirements/specifications)
+##Requirement Gathering Process
+We consulted our professor for advice for the project, since he has indicated his experience in module planning.
 
-To rephrase this part when goal is decided.
+##Non-functional requirements
+1. Our program requires a persistent internet connection.
+2. Our program runs in Google Chrome. Users are also expected to have their Google Chrome browser auto-updated by default.
+3. Our program should be able to handle large volumes (~500MB) of text data.
+4. Our program should complete each user request in less than 5 seconds. This is computed from the time when the user clicks on a button, to the time where the display finishes loading.
+5. Our program should have user accounts.
+6. Our program should have passwords as a security measure.
+7. Our program should have password recovery measure.
+8. Our program should have input sanitation as a security measure.
+9. Our program’s database should be safe from penetration as a security measure.
+10. Our program should be general enough to accommodate modules outside of CS modules if given the data.
+11. Our program should not crash when encountering invalid inputs or queries.
 
-## Requirement Gathering Process
+##Functional Requirements
+###Basic requirements (MUST HAVES)
 
-## Non-functional requirements
+####CRUD:
+1. As a user, I want to be able to add modules to the system, so that I can introduce new modules in the curriculum.
+(By adding, the user should supply ALL information for the modules, which includes:
+  * Module code
+  * Module name
+  * Modular credits
+  * Module Description
+  * Preclusion
+  * Prerequisites
+  * Semesters offered
+  * Workload
+  * Exam date (if available)
+  * By ‘module’, we refer to modules that are unofficial - i.e. those that do not exist in the system, but have been announced by the department as a potential future module)
+  * By default, all existing modules and their information will be pulled from the official SoC website (i.e. users does not have to add the module himself)
 
-**Use Cases**
+2. As a user, I want to be able to flag modules from the system as “removed”, so that I can consider it removed from the curriculum.
 
--> Helps with consideration of exceptional cases
+3. As a user, I want to be able to change a module in the system, so that I can change that module in the curriculum.
+(By ‘change’, everything about a module, except its module code, can be changed.)
 
--> List them down (if we are using this)
+4. As a user, I want to be able to undo changes to a module, so that I can revert an unfavorable change to a module in the curriculum.
+(By ‘changes’, we refer to any information about a module, except the module code.)
 
+####Queries:
+5. As a user, I want to know how many students plan to take a certain module during a specific semester, so that I can decide if I want to mount it or not.
 
-**User Stories**
+6. As a user, I want to be able to see all other modules associated with a module (prerequisites and/or successive modules), so that I can see what other modules will be affected by changes to one of them.
 
--> As XXX, I want to YYY, so that ZZZ if AAA... ...
+7. As a user, I want to see how many students belong to a particular focus area, so that I can find out how many will be affected by a change to modules in their focus area.
 
--> Start off from simpler to more higher-level user stories
+8. As a user, I want to see the list of modules which are recently flagged as “removed” in the system so that they can be announced to students as “removed” when publishing circulars for curriculum changes.
+(By ‘recently’, we refer to modules that initially still set as ‘mounted’, but are subsequently set as ‘not mounted’)
 
--> List them down (if we are using this)
+9. As a user, I want to see the maximum class size of a module for the current semester, so that I know whether I should adjust the quota or not.
 
+10. As a user, I want to set class quotas for modules in future semesters, so that I can compare the demand with the preset class quota.
 
-## Functional Requirements
+11. As a user, I want to get a list of all students whose study planners include a modified module (changed or removed) and/or fail to meet prerequisite(s) for the modified module, so that I can find out how many or which type of students are affected.
+
+12. As a user, I want to know which modules have more interested students than preset quota, so that I can decide if I want to open up more slots for that module.
+
+13. As a user, I want to be able to sort modules by some criteria, so that I can pay attention to different aspects for module planning.
+These criteria include:
+  * Number of students (popularity)
+  * Module code (lexicographical order)
+
+14. As a user, I want to be able to filter modules by some criteria, so that I can restrict my view of modules to aid in module planning.
+These criteria include:
+  * Focus area
+  * Focus primary/elective
+  * Semester offered
+
+15. As a user, I want be able to see modules usually taken together in the same semester so that I can figure out how to prevent class clashes for those modules.
+
+####Security:
+16. As a user, I want to be able to create a user account, so that I can gain access to the system.
+
+17. As a user, I want to be able to login to the system, so that I can access the system.
+
+18. As a user, I want to be able to reset my password, so that I can regain access to the system in case I forget it.
+
+19. As a super-admin, I want to be able to delete an account so that I can stop previously authorized users from accessing the system. (i.e. when the professor/staff leaves the university)
+ 
+###Higher-level requirements (Good to have)
+
+1. As a user, I want be able to see the general time gap between prerequisite modules and the module so that it can help professors determine how much of the prerequisite knowledge have the students retained.
+
+2. As a user, I want to be able to alert students who plan to take a certain module of upcoming changes to that module so that they can be notified to change their plan.
+
+3. As a user, I want to be able to view the modules by focus area so that I can plan modules for focus areas.
+
+4. As a user, I want to see what modules students have taken before they take a certain module, so that I know what they learnt prior to taking that module and can adjust the lesson plan accordingly.
+
+5. As a user, I want to see what modules students have taken before they go for internship, so that I can share these details with companies and they will know what to expect from students.
+
+6. As a user, I want to find pairs of modules that do not have any student that are planning to take both at the same semester, so that I know which modules can have classes scheduled at the same time.
+
+7. As a user, I want to know the types (seniority, focus area) of students who plan to read a certain module during a certain semester.
+
+8. As a user, I want a visualization of the past popularity of modules so that I can decide which modules should be offered more often.
+
+9. As a user, I want to see all modules with a specified range of people taking them, so that I know how to allocate venues for them.
