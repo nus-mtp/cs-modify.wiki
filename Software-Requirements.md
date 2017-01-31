@@ -92,7 +92,7 @@ These criteria include:
 
 3. As a user, I want to be able to view the modules by focus area so that I can plan modules for focus areas.
 
-4. As a user, I want to see how many students have taken module A prior to taking module B, so that I know whether students taking module B need to be recapped on what they have learnt in module A.
+4. As a user, I want to see how many students have taken module A prior to taking module B, so that I know whether I need to touch on the contents of module A while teaching module B.
 
 5. As a user, I want to see what modules students have taken before they go for internship, so that I can share these details with companies and they will know what to expect from students.
 
