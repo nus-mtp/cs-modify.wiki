@@ -30,9 +30,7 @@ We consulted our professor for advice for the project, since he has indicated hi
   * Module Description
   * Preclusion
   * Prerequisites
-  * Semesters offered
   * Workload
-  * Exam date (if available)
   * By ‘module’, we refer to modules that are unofficial - i.e. those that do not exist in the system, but have been announced by the department as a potential future module)
   * By default, all existing modules and their information will be pulled from the official SoC website (i.e. users does not have to add the module himself)
 
@@ -47,37 +45,37 @@ We consulted our professor for advice for the project, since he has indicated hi
 5. As a user, I want to be able to delete a module that was manually added into the system, so that I can revert the creation of a new module.
 
 ####Queries:
-5. As a user, I want to know how many students plan to take a certain module during a specific semester, so that I can decide if I want to mount it or not.
+1. As a user, I want to know how many students plan to take a certain module during a specific semester, so that I can decide if I want to mount it or not.
 
-6. As a user, I want to be able to see all other modules associated with a module (prerequisites and/or successive modules), so that I can see what other modules will be affected by changes to one of them.
+2. As a user, I want to be able to see all other modules associated with a module (prerequisites and/or successive modules), so that I can see what other modules will be affected by changes to one of them.
 
-7. As a user, I want to see how many students belong to a particular focus area, so that I can find out how many will be affected by a change to modules in their focus area.
+3. As a user, I want to see how many students belong to a particular focus area, so that I can find out how many will be affected by a change to modules in their focus area.
 
-8. As a user, I want to see the list of modules which are recently flagged as “removed” in the system so that they can be announced to students as “removed” when publishing circulars for curriculum changes.
+4. As a user, I want to see the list of modules which are recently flagged as “removed” in the system so that they can be announced to students as “removed” when publishing circulars for curriculum changes.
 (By ‘recently’, we refer to modules that initially still set as ‘mounted’, but are subsequently set as ‘not mounted’)
 
-9. As a user, I want to see the maximum class size of a module for the current semester, so that I know whether I should adjust the quota or not.
+5. As a user, I want to see the maximum class size of a module for the current semester, so that I know whether I should adjust the quota or not.
 
-10. As a user, I want to set class quotas for modules in future semesters, so that I can compare the demand with the preset class quota.
+6. As a user, I want to set class quotas for modules in future semesters, so that I can compare the demand with the preset class quota.
 
-11. As a user, I want to get a list of all students whose study planners include a modified module (changed or removed) and/or fail to meet prerequisite(s) for the modified module, so that I can find out how many or which type of students are affected.
+7. As a user, I want to get a list of all students whose study planners include a modified module (changed or removed) and/or fail to meet prerequisite(s) for the modified module, so that I can find out how many or which type of students are affected.
 
-12. As a user, I want to know which modules have more interested students than preset quota, so that I can decide if I want to open up more slots for that module.
+8. As a user, I want to know which modules have more interested students than preset quota, so that I can decide if I want to open up more slots for that module.
 
-13. As a user, I want to be able to sort modules by some criteria, so that I can pay attention to different aspects for module planning.
+9. As a user, I want to be able to sort modules by some criteria, so that I can pay attention to different aspects for module planning.
 These criteria include:
   * Number of students (popularity)
   * Module code (lexicographical order)
 
-14. As a user, I want to be able to filter modules by some criteria, so that I can restrict my view of modules to aid in module planning.
+10. As a user, I want to be able to filter modules by some criteria, so that I can restrict my view of modules to aid in module planning.
 These criteria include:
   * Focus area
   * Focus primary/elective
   * Semester offered
 
-15. As a user, I want be able to see modules usually taken together in the same semester so that I can figure out how to prevent class clashes for those modules.
+11. As a user, I want be able to see modules usually taken together in the same semester so that I can figure out how to prevent class clashes for those modules.
 
-16. As a user, I want to see students by their year of study, so that I can find out how many students, by their year of study, will be affected by a change to modules in the current year of study.
+12. As a user, I want to see students by their year of study, so that I can find out how many students, by their year of study, will be affected by a change to modules in the current year of study.
 
 ####Security:
 1. As a user, I want to be able to create a user account, so that I can gain access to the system.
@@ -106,8 +104,10 @@ These criteria include:
 
 8. As a user, I want a visualization of the past popularity of modules so that I can decide which modules should be offered more often.
 
-9. As a user, I want to see all modules with a specified range of people taking them, so that I know how to allocate venues for them.
+9. As a user, I want to see all modules with a specified class size, so that I know how to allocate venues for them.
 
 10. As a user, I want to see notifications whenever there are changes made to a module, so that I can see a history of recent changes made to modules.
 
 11. As a user, I want to mark modules as 'starred', so that I can easily access these modules whenever I want.
+
+12. As a user, I want to be able to upload alternative mounting plans, so that I can compare student statistics for these mounting plans.
