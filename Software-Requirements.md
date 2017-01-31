@@ -44,6 +44,8 @@ We consulted our professor for advice for the project, since he has indicated hi
 4. As a user, I want to be able to undo changes to a module, so that I can revert an unfavorable change to a module in the curriculum.
 (By ‘changes’, we refer to any information about a module, except the module code.)
 
+5. As a user, I want to be able to delete a module that was manually added into the system, so that I can revert the creation of a new module.
+
 ####Queries:
 5. As a user, I want to know how many students plan to take a certain module during a specific semester, so that I can decide if I want to mount it or not.
 
@@ -75,14 +77,16 @@ These criteria include:
 
 15. As a user, I want be able to see modules usually taken together in the same semester so that I can figure out how to prevent class clashes for those modules.
 
+16. As a user, I want to see students by their year of study, so that I can find out how many students, by their year of study, will be affected by a change to modules in the current year of study.
+
 ####Security:
-16. As a user, I want to be able to create a user account, so that I can gain access to the system.
+1. As a user, I want to be able to create a user account, so that I can gain access to the system.
 
-17. As a user, I want to be able to login to the system, so that I can access the system.
+2. As a user, I want to be able to login to the system, so that I can access the system.
 
-18. As a user, I want to be able to reset my password, so that I can regain access to the system in case I forget it.
+3. As a user, I want to be able to reset my password, so that I can regain access to the system in case I forget it.
 
-19. As a super-admin, I want to be able to delete an account so that I can stop previously authorized users from accessing the system. (i.e. when the professor/staff leaves the university)
+4. As a super-admin, I want to be able to delete an account so that I can stop previously authorized users from accessing the system. (i.e. when the professor/staff leaves the university)
  
 ###Higher-level requirements (Good to have)
 
@@ -103,3 +107,7 @@ These criteria include:
 8. As a user, I want a visualization of the past popularity of modules so that I can decide which modules should be offered more often.
 
 9. As a user, I want to see all modules with a specified range of people taking them, so that I know how to allocate venues for them.
+
+10. As a user, I want to see notifications whenever there are changes made to a module, so that I can see a history of recent changes made to modules.
+
+11. As a user, I want to mark modules as 'starred', so that I can easily access these modules whenever I want.
