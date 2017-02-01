@@ -1,0 +1,38 @@
+# Work Log
+
+## Week 2
+**Tuesday:**
+### As a team
+* Interview Prof Ooi to learn more about the project scope and requirements
+* Brainstorm and come up with list of software requirements (user stories)
+
+**Wednesday:**
+### As a team
+* Meet Prof Ooi to review software requirements
+* Refine some of the software requirements
+
+## Week 3
+**Tuesday:**
+### As a team
+* Discuss the general flow of the program
+* Discuss and come up with schema and ER diagram
+
+**Wednesday:**
+### As a team
+* Continue discussion and refinement of schema/ER
+* Discuss and come up with UI sketches (based on user requirements)
+* Discuss and create rough sketch of program's architecture
+* Meet Prof Ooi to review progress
+
+## Week 4
+**Tuesday:**
+### As a team
+* Discuss and refine some of the user requirements
+* Discuss and refine some parts of the UI
+
+**Wednesday:**
+### As a team
+* Discuss and come up with architecture diagram v1
+
+### Individual
+* Discuss and come up wth schema/ER v1
