@@ -88,7 +88,7 @@ These criteria include:
  
 ###Higher-level requirements (Good to have)
 
-1. As a user, I want be able to see the general time gap between prerequisite modules and the module so that it can help professors determine how much of the prerequisite knowledge have the students retained.
+1. As a user, I want be able to see the general time gap between prerequisite modules and the module so that it can help professors gauge how much of the prerequisite knowledge have the students retained.
 
 2. As a user, I want to be able to get a list of students who plan to take a certain module with upcoming changes affecting it, so that I can notify them to change their plan.
 
@@ -106,8 +106,8 @@ These criteria include:
 
 9. As a user, I want to see all modules with a specified class size, so that I know how to allocate venues for them.
 
-10. As a user, I want to see notifications whenever there are changes made to a module, so that I can see a history of recent changes made to modules.
+10. As a user, I want to mark modules as 'starred', so that I can easily access these modules whenever I want.
 
-11. As a user, I want to mark modules as 'starred', so that I can easily access these modules whenever I want.
+11. As a user, I want to be able to create alternative mounting plans, so that I can compare student statistics for these mounting plans.
 
-12. As a user, I want to be able to create alternative mounting plans, so that I can compare student statistics for these mounting plans.
+12. As a user, I want to be able to upload alternative mounting plans, so that I can compare student statistics for these mounting plans.
