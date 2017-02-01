@@ -7,7 +7,7 @@ Welcome to our wiki!
 ## Table of Contents
 1. [Project Specifications](https://github.com/nus-mtp/cs-modify/wiki/Project-Specifications)
 
-- Contains project architecture, ER diagram and UI flow map.
+  - Contains project architecture, ER diagram and UI flow map.
 
 2. [Software Requirements](https://github.com/nus-mtp/cs-modify/wiki/Software-Requirements)
 3. [Work Log for Guo Qiang](https://github.com/nus-mtp/cs-modify/wiki/Work-Log-for-Guo-Qiang)
