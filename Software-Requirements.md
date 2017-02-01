@@ -90,7 +90,7 @@ These criteria include:
 
 1. As a user, I want be able to see the general time gap between prerequisite modules and the module so that it can help professors determine how much of the prerequisite knowledge have the students retained.
 
-2. As a user, I want to be able to alert students who plan to take a certain module of upcoming changes to that module so that they can be notified to change their plan.
+2. As a user, I want to be able to get a list of students who plan to take a certain module with upcoming changes affecting it, so that I can notify them to change their plan.
 
 3. As a user, I want to be able to view the modules by focus area so that I can plan modules for focus areas.
 
