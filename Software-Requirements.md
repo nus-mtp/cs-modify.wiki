@@ -110,4 +110,4 @@ These criteria include:
 
 11. As a user, I want to mark modules as 'starred', so that I can easily access these modules whenever I want.
 
-12. As a user, I want to be able to upload alternative mounting plans, so that I can compare student statistics for these mounting plans.
+12. As a user, I want to be able to create alternative mounting plans, so that I can compare student statistics for these mounting plans.
