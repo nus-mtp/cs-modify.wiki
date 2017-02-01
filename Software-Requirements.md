@@ -39,7 +39,7 @@ We consulted our professor for advice for the project, since he has indicated hi
 3. As a user, I want to be able to change a module in the system, so that I can change that module in the curriculum.
 (By ‘change’, everything about a module, except its module code, can be changed.)
 
-4. As a user, I want to be able to undo changes to a module, so that I can revert an unfavorable change to a module in the curriculum.
+4. As a user, I want to be able to restore a module to its original state, so that I can revert unfavorable changes to a module in the curriculum.
 (By ‘changes’, we refer to any information about a module, except the module code.)
 
 5. As a user, I want to be able to delete a module that was manually added into the system, so that I can revert the creation of a new module.
