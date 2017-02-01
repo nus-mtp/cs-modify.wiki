@@ -32,10 +32,7 @@
 
 **Wednesday:**
 ### As a team
-* Discuss and come up with architecture diagram v1  
+* Discuss and come up with architecture diagram v1
 
-### Guo Qiang, Xiaoxiao
-* Discuss and come up with UI v1 
-
-### Nicholas, Qi Xuan, Ruofan
-* Discuss and come up wth schema/ER v1
+### Individual
+* Discuss and come up with UI v1
