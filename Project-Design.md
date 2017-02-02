@@ -1,4 +1,4 @@
-# PROJECT SPECIFICATIONS
+# PROJECT DESIGN
 
 ## Project Architecture
 ![Architecture Diagram](https://cloud.githubusercontent.com/assets/12347266/22538092/cf1396f6-e94a-11e6-9398-4cbb3584e29a.jpg)
