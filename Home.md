@@ -5,7 +5,7 @@ Welcome to our wiki!
 (update this home page as we go along)
 
 ## Table of Contents
-1. [Project Specifications](https://github.com/nus-mtp/cs-modify/wiki/Project-Specifications)
+1. [Project Design](https://github.com/nus-mtp/cs-modify/wiki/Project-Design)
 
   - Contains project architecture, ER diagram and UI flow map.
 
