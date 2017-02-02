@@ -1,5 +1,5 @@
 ## Table of Contents
-* [Project Specifications](https://github.com/nus-mtp/cs-modify/wiki/Project-Specifications)
+* [Project Design](https://github.com/nus-mtp/cs-modify/wiki/Project-Design)
 * [Software Requirements](https://github.com/nus-mtp/cs-modify/wiki/Software-Requirements)
 * Work Logs  
   * [Work Log for Guo Qiang](https://github.com/nus-mtp/cs-modify/wiki/Work-Log-for-Guo-Qiang)
