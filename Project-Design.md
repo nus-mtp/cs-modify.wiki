@@ -1,7 +1,7 @@
 # PROJECT DESIGN
 
 ## Project Architecture
-[[images/Architecture Diagram.png]]]
+[[images/Architecture Diagram.png]]
 
 View link: https://drive.google.com/open?id=0B3_4TQRv9s3SbkVYVlEwbHJjN0k
 
