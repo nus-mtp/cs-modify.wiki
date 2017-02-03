@@ -85,6 +85,8 @@ These criteria include:
 3. As a user, I want to be able to reset my password, so that I can regain access to the system in case I forget it.
 
 4. As a super-admin, I want to be able to delete an account so that I can stop previously authorized users from accessing the system. (i.e. when the professor/staff leaves the university)
+
+5. As a super-admin, I want to be able to activate an account, so that I can approve a user's access to the system.
  
 ###Higher-level requirements (Good to have)
 
