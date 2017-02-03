@@ -61,7 +61,7 @@ The criteria for such 'grouping' will be by:
 
 6. As a user, I want to set class quotas for modules in future semesters, so that I can compare the demand with the preset class quota.
 
-7. As a user, I want to get a list of all students whose study planners include a modified module (changed or removed) and/or fail to meet prerequisite(s) for the modified module, so that I can find out how many or which type of students are affected.
+7. As a user, I want to get a count of all students whose study planners include a modified module (changed or removed) and/or fail to meet prerequisite(s) for the modified module, so that I can find out how many or which type of students are affected.
 
 8. As a user, I want to know which modules have more interested students than preset quota, so that I can decide if I want to open up more slots for that module.
 
