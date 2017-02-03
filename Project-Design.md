@@ -1,12 +1,14 @@
 # PROJECT DESIGN
 
 ## Project Architecture
-![Architecture Diagram](https://cloud.githubusercontent.com/assets/12347266/22538092/cf1396f6-e94a-11e6-9398-4cbb3584e29a.jpg)
+[[images/Architecture Diagram.png]]]
 
-View link: https://drive.google.com/open?id=0B3_4TQRv9s3STDB6UUlYV19qeXM
+View link: https://drive.google.com/open?id=0B3_4TQRv9s3SbkVYVlEwbHJjN0k
 
 ## ER Diagram
 [[images/ER Diagram.jpeg]]
+
+View link: https://drive.google.com/open?id=0B0jqRzuW3nX_eDZNUHhtQWhzMGM
 
 ## User Interface Flow Map
 [[images/UI_Flow.png]]
