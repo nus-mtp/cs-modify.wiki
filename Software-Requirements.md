@@ -49,7 +49,10 @@ We consulted our professor for advice for the project, since he has indicated hi
 
 2. As a user, I want to be able to see all other modules associated with a module (prerequisites and/or successive modules), so that I can see what other modules will be affected by changes to one of them.
 
-3. As a user, I want to see how many students belong to a particular focus area, so that I can find out how many will be affected by a change to modules in their focus area.
+3. As a user, I want to see how many students belong to a certain group, so that I can find out how many will be affected by a change to modules in their group.
+The criteria for such 'grouping' will be by:
+  * Focus Area
+  * Year of Study
 
 4. As a user, I want to see the list of modules which are recently flagged as “removed” in the system so that they can be announced to students as “removed” when publishing circulars for curriculum changes.
 (By ‘recently’, we refer to modules that initially still set as ‘mounted’, but are subsequently set as ‘not mounted’)
@@ -74,8 +77,6 @@ These criteria include:
   * Semester offered
 
 11. As a user, I want be able to see modules usually taken together in the same semester so that I can figure out how to prevent class clashes for those modules.
-
-12. As a user, I want to see students by their year of study, so that I can find out how many students, by their year of study, will be affected by a change to modules in the current year of study.
 
 ####Security:
 1. As a user, I want to be able to create a user account, so that I can gain access to the system.
