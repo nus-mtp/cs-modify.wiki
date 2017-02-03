@@ -91,7 +91,7 @@ These criteria include:
  
 ###Higher-level requirements (Good to have)
 
-1. As a user, I want be able to see the general time gap between prerequisite modules and the module so that it can help professors gauge how much of the prerequisite knowledge have the students retained.
+1. As a user, I want be able to see the general time gap between prerequisite modules (taken in any semester) and the target module (for a specified semester), so that it can help professors gauge how much of the prerequisite knowledge have the students retained.
 
 2. As a user, I want to be able to get a list of students who plan to take a certain module with upcoming changes affecting it, so that I can notify them to change their plan.
 
