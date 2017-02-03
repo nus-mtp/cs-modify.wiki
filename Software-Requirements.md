@@ -95,22 +95,20 @@ These criteria include:
 
 2. As a user, I want to be able to get a list of students who plan to take a certain module with upcoming changes affecting it, so that I can notify them to change their plan.
 
-3. As a user, I want to be able to view the modules by focus area so that I can plan modules for focus areas.
+3. As a user, I want to see how many students have taken module A prior to taking module B, so that I know whether I need to touch on the contents of module A while teaching module B.
 
-4. As a user, I want to see how many students have taken module A prior to taking module B, so that I know whether I need to touch on the contents of module A while teaching module B.
+4. As a user, I want to see what modules students have taken before they go for internship, so that I can share these details with companies and they will know what to expect from students.
 
-5. As a user, I want to see what modules students have taken before they go for internship, so that I can share these details with companies and they will know what to expect from students.
+5. As a user, I want to find pairs of modules that do not have any student that are planning to take both at the same semester, so that I know which modules can have classes scheduled at the same time.
 
-6. As a user, I want to find pairs of modules that do not have any student that are planning to take both at the same semester, so that I know which modules can have classes scheduled at the same time.
+6. As a user, I want to know the types (seniority, focus area) of students who plan to read a certain module during a certain semester.
 
-7. As a user, I want to know the types (seniority, focus area) of students who plan to read a certain module during a certain semester.
+7. As a user, I want a visualization of the past popularity of modules so that I can decide which modules should be offered more often.
 
-8. As a user, I want a visualization of the past popularity of modules so that I can decide which modules should be offered more often.
+8. As a user, I want to see all modules with a specified class size, so that I know how to allocate venues for them.
 
-9. As a user, I want to see all modules with a specified class size, so that I know how to allocate venues for them.
+9. As a user, I want to mark modules as 'starred', so that I can easily access these modules whenever I want.
 
-10. As a user, I want to mark modules as 'starred', so that I can easily access these modules whenever I want.
+10. As a user, I want to be able to create alternative mounting plans, so that I can compare student statistics for these mounting plans.
 
-11. As a user, I want to be able to create alternative mounting plans, so that I can compare student statistics for these mounting plans.
-
-12. As a user, I want to be able to upload alternative mounting plans, so that I can compare student statistics for these mounting plans.
+11. As a user, I want to be able to upload alternative mounting plans, so that I can compare student statistics for these mounting plans.
