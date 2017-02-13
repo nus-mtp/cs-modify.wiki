@@ -1,4 +1,4 @@
-# Work Log
+# Work Log for Qi Xuan
 
 ## Week 2
 **Tuesday:**
@@ -36,3 +36,12 @@
 
 ### Individual
 * Discuss and come up wth schema/ER v1
+
+## Week 5
+### As a team
+* Project setup (Travis, Heroku, Database)
+
+### Individual
+* Set up Database
+* Translate CSV to SQL statements
+* Coded functions for templates
