@@ -43,5 +43,5 @@
 
 ### Individual
 * Set up Heroku
-* Integrate templates with functionality
+* Integrate UI with template functions
 * Component integration of database and templates
