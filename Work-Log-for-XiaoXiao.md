@@ -36,3 +36,12 @@
 
 ### Individual
 * Discuss and come up with UI v1
+
+## Week 5
+### As a team
+* Project setup (Travis, Heroku, Database)
+
+### Individual
+* Coded UI sites
+* Translated python code into HTML templates
+* Wrote unit tests for UI
