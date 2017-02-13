@@ -36,3 +36,13 @@
 
 ### Individual
 * Discuss and come up wth schema/ER v1
+
+## Week 5
+### As a team
+* Project setup (Travis, Heroku, Database)
+
+### Individual
+* Set up Database
+* Coded templates
+* Coded CRUD function for templates
+* Unit tests for database
