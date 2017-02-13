@@ -36,3 +36,12 @@
 
 ### Individual
 * Discuss and come up with schema/ER v1
+
+## Week 5
+### As a team
+* Project setup (Travis, Heroku, Database)
+
+### Individual
+* Set up Heroku
+* Integrate templates with functionality
+* Component integration of database and templates
