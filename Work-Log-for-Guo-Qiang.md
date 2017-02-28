@@ -45,3 +45,12 @@
 * Set up Travis
 * Coded UI sites
 * Wrote unit tests for UI
+
+## Week 6
+### As a team
+* Plan list of features for sprint 2
+* Did group code review
+
+### Individual
+* Implemented login/registration UI
+* Polished UI for displaying module mountings
