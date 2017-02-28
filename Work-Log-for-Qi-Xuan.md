@@ -45,3 +45,12 @@
 * Set up Database
 * Translate CSV to SQL statements
 * Coded functions for templates
+
+## Week 6
+### As a team
+* Plan list of features for sprint 2
+* Did group code review
+
+### Individual
+* Backend code for Security #1: As a user, I want to be able to create a user account, so that I can gain access to the system.
+* Backend code for Security #2: As a user, I want to be able to login to the system, so that I can access the system.
