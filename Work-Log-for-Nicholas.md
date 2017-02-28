@@ -45,3 +45,12 @@
 * Set up Heroku
 * Integrate UI with template functions
 * Component integration of database and templates
+
+## Week 6
+### As a team
+* Plan list of features for sprint 2
+* Did group code review
+
+### Individual
+* Backend code for Queries #3: See how many students belong to a certain group (group by focus area, year of study)
+* Backend code for Queries #8: List of modules with more interested students than preset quota
