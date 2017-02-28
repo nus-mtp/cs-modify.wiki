@@ -46,3 +46,16 @@
 * Coded templates
 * Coded CRUD function for templates
 * Unit tests for database
+
+## Week 6
+### As a team
+* Plan list of features for sprint 2
+* Did group code review
+
+### Individual
+Implemented backend codes for:
+* Catching of duplicate module codes
+* Display of mounting status for every module (mounted, unmounted, or not mounted)
+* Editing of module name, description and MC
+* Mounting/Unmounting of module in a specific AY/Sem
+* Editing of module quota in a specific AY/Sem
