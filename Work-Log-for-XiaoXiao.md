@@ -44,4 +44,12 @@
 ### Individual
 * Coded UI sites
 * Translated python code into HTML templates
-* Wrote unit tests for UI
+
+## Week 6
+### As a team
+
+* Plan list of features for sprint 2
+* Did group code review
+
+### Individual
+* Wrote Edit Module page
