@@ -23,32 +23,32 @@ We consulted our professor for advice for the project, since he has indicated hi
 
 ####CRUD:
 1. As a user, I want to be able to add modules to the system, so that I can introduce new modules in the curriculum.
-- By adding, the user should supply ALL essential information for the modules, which includes:
-  * Module code
-  * Module name
-  * Modular credits
-  * Module description
+  * By adding, the user should supply ALL essential information for the modules, which includes:
+    * Module code
+    * Module name
+    * Modular credits
+    * Module description
   * By ‘module’, we refer to modules that are unofficial - i.e. those that do not exist in the system, but have been announced by the department as a potential future module)
   * By default, all existing modules and their information will be pulled from the official SoC website (i.e. users does not have to add the module himself)
 
 2. As a user, I want to be able to see the mounting status of a module for a particular AY/Sem.
-- There are 3 possible mounting statuses:
-  * Mounted
-  * Unmounted (i.e. mounted in current AY/Sem, but not mounted in target AY/Sem)
-  * Not mounted (i.e. not mounted in current AY/Sem or target AY/Sem)
+  * There are 3 possible mounting statuses:
+    * Mounted
+    * Unmounted (i.e. mounted in current AY/Sem, but not mounted in target AY/Sem)
+    * Not mounted (i.e. not mounted in current AY/Sem or target AY/Sem)
 
 3. As a user, I want to be able to edit a module in the system, so that I can change its information.
-- The information that can be edited includes:
-  * Module name
-  * Modular credits
-  * Module description
-  * Preclusion
-  * Prerequisite
-  * Mounting status (for an AY/Sem)
-  * Quota (for an AY/Sem)
+  * The information that can be edited includes:
+    * Module name
+    * Modular credits
+    * Module description
+    * Preclusion
+    * Prerequisite
+    * Mounting status (for an AY/Sem)
+    * Quota (for an AY/Sem)
 
 4. As a user, I want to be able to restore a module to its original state, so that I can revert unfavorable changes to a module in the curriculum.
-(By ‘changes’, we refer to any information about a module, except the module code.)
+  * By ‘changes’, we refer to any information about a module, except the module code.
 
 5. As a user, I want to be able to delete a module that was manually added into the system, so that I can revert the creation of a new module.
 
