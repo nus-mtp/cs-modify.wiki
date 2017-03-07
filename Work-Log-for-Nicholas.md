@@ -54,3 +54,12 @@
 ### Individual
 * Backend code for Queries #3: See how many students belong to a certain group (group by focus area, year of study)
 * Backend code for Queries #8: List of modules with more interested students than preset quota
+
+## Week 7
+### As a team
+* Plan list of features for sprint 3
+
+### Individual
+* Backend code for Queries #11: See modules usually taken together in the same semester with respect to specified module,
+and with respect to all modules.
+* Debugged some frontend and backend features.
