@@ -28,8 +28,8 @@ We consulted our professor for advice for the project, since he has indicated hi
     * Module name
     * Modular credits
     * Module description
-  * By ‘module’, we refer to modules that are unofficial - i.e. those that do not exist in the system, but have been announced by the department as a potential future module)
-  * By default, all existing modules and their information will be pulled from the official SoC website (i.e. users does not have to add the module himself)
+  * By ‘module’, we refer to modules that are unofficial - i.e. those that do not exist in the system, but have been planned by the department as a potential future module)
+  * By default, all existing modules and their information will be provided by SoC office in an excel file, which will be used to populate the database (i.e. user does not have to add the module one by one into the system)
 
 2. As a user, I want to be able to see the mounting status of a module for a particular AY/Sem.
   * There are 3 possible mounting statuses:
@@ -63,8 +63,10 @@ The criteria for such 'grouping' will be by:
   * Focus Area
   * Year of Study
 
-4. As a user, I want to see the list of modules which are recently flagged as “removed” in the system so that they can be announced to students as “removed” when publishing circulars for curriculum changes.
-(By ‘recently’, we refer to modules that initially still set as ‘mounted’, but are subsequently set as ‘not mounted’)
+4. As a user, I want to see the list of modules which have been modified, so that the changes can be announced to students when publishing circulars for curriculum changes. The type of modifications include:
+  * Changes in mounting
+  * Changes in quota
+  * Changes in module details (name, description, MC)
 
 5. As a user, I want to see the maximum class size of a module for the current semester, so that I know whether I should adjust the quota or not.
 
