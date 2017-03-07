@@ -54,3 +54,13 @@
 ### Individual
 * Implemented login/registration UI
 * Polished UI for displaying module mountings
+
+## Week 7
+### As a team
+* Plan list of features for sprint 3
+
+### Individual
+* Implemented parser for parsing prerequisites
+* Implemented sessions bug-fix
+* Implemented application's home page
+* Fixed minor UI issues
