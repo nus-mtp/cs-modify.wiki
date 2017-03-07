@@ -54,3 +54,11 @@
 ### Individual
 * Backend code for Security #1: As a user, I want to be able to create a user account, so that I can gain access to the system.
 * Backend code for Security #2: As a user, I want to be able to login to the system, so that I can access the system.
+
+## Week 7
+### As a team
+* Plan list of features for sprint 3
+
+### Individual
+* Debugged some frontend and backend features
+* Debugging sessions and modifying test cases to accommodate the new sessions.
