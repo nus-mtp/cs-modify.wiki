@@ -59,3 +59,16 @@ Implemented backend codes for:
 * Editing of module name, description and MC
 * Mounting/Unmounting of module in a specific AY/Sem
 * Editing of module quota in a specific AY/Sem
+
+## Week 7
+### As a team
+* Plan list of features for sprint 3
+
+### Individual
+Implemented frontend and backend codes for:
+* Viewing of modified modules and the information that has been modified
+* Classifying the modified modules based on type of information modified (mounting, quota, name, description or MC)
+* Restoration of module information
+Other changes:
+* Bug fixes for fixed and tentative amounting
+* Displaying outcome messages are no longer handled by sessions, but by a new class (Outcome) instead
