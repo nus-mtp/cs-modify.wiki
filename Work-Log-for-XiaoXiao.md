@@ -53,3 +53,12 @@
 
 ### Individual
 * Wrote Edit Module page
+
+## Week 7
+### As a team
+
+* Plan list of features for sprint 3
+
+### Individual
+* Wrote overlapping modules html page
+* Integrated backend code for overlapping modules with frontend code
