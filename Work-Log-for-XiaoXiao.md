@@ -67,6 +67,7 @@
 ###As a team
 
 * Plan list of features for sprint 4
+
 ###Individual
 
 * Implement UI fixes from UI issues raised from Usability Heuristics Evaluation
