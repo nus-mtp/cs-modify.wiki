@@ -63,3 +63,13 @@
 * Backend code for Queries #11: See modules usually taken together in the same semester with respect to specified module,
 and with respect to all modules.
 * Debugged some frontend and backend features.
+
+## Week 8
+### As a team
+* Plan list of features for sprint 4
+
+### Individual
+* Added additional module name return fields for Oversubscribed modules and Modules Usually Taken Together.
+* Backend code for High Level 2: Get list of students who plan to take a certain module
+* Backend code for High Level 5: Find pairs of modules that do not have any student that are planning to take both at the same semester.  
+* Python script to automatic clean and repopulate database.
