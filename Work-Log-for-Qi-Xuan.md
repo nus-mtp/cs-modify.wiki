@@ -62,3 +62,11 @@
 ### Individual
 * Debugged some frontend and backend features
 * Debugging sessions and modifying test cases to accommodate the new sessions.
+
+## Week 8
+### As a team
+* Plan list of features for sprint 4
+
+### Individual
+* Implemented own sessions handler 
+* Re-modifying test cases to accommodate the newER sessions.
