@@ -64,3 +64,12 @@
 * Implemented sessions bug-fix
 * Implemented application's home page
 * Fixed minor UI issues
+
+## Week 8
+### As a team
+* Plan list of features for sprint 4
+
+### Individual
+* Implement UI fixes from UI issues raised from Usability Heuristics Evaluation
+* Restyled Modified Modules page
+* Created script for populating module prerequisites in database
