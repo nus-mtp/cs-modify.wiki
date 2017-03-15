@@ -73,3 +73,11 @@ Implemented frontend and backend codes for:
 Other changes:
 * Bug fixes for fixed and tentative amounting
 * Displaying outcome messages are no longer handled by sessions, but by a new class (Outcome) instead
+
+## Week 8
+### As a team
+* Plan list of features for sprint 4
+
+### Individual
+* Implemented frontend & backend codes for 'Modules Taken Prior To Others' page
+* Edited backend for 'Modified Modules' page to sync with UI changes
