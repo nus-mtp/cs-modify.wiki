@@ -1,11 +1,11 @@
-#SOFTWARE REQUIREMENTS
-##The Goal of the Project
+# SOFTWARE REQUIREMENTS
+## The Goal of the Project
 Our project aims to **offer visualizations of data** (such as module demand, module demand history) and **simulations of data changes** (such as changes to class size, the dismounting of a module, changes to module prerequisites) to Module Administrators, so that it can **help them to plan modules more efficiently and conveniently**.
 
-##Requirement Gathering Process
+## Requirement Gathering Process
 We consulted our professor for advice for the project, since he has indicated his experience in module planning.
 
-##Non-functional requirements
+## Non-functional requirements
 1. Our program requires a persistent internet connection.
 2. Our program runs in Google Chrome. Users are also expected to have their Google Chrome browser auto-updated by default.
 3. Our program should be able to handle large volumes (~500MB) of text data.
@@ -18,10 +18,10 @@ We consulted our professor for advice for the project, since he has indicated hi
 10. Our program should be general enough to accommodate modules outside of CS modules if given the data.
 11. Our program should not crash when encountering invalid inputs or queries.
 
-##Functional Requirements
-###Basic requirements (MUST HAVES)
+## Functional Requirements
+### Basic requirements (MUST HAVES)
 
-####CRUD:
+#### CRUD:
 1. As a user, I want to be able to add modules to the system, so that I can introduce new modules in the curriculum.
   * By adding, the user should supply ALL essential information for the modules, which includes:
     * Module code
@@ -53,10 +53,10 @@ We consulted our professor for advice for the project, since he has indicated hi
 5. As a user, I want to be able to delete a module that was manually added into the system, so that I can revert the creation of a new module.
 
 
-####Queries:
+#### Queries:
 1. As a user, I want to know how many students plan to take a certain module during a specific semester, so that I can decide if I want to mount it or not.
 
-2. As a user, I want to be able to see all other modules associated with a module (prerequisites and/or successive modules), so that I can see what other modules will be affected by changes to one of them.
+2. As a user, I want to be able to see all other modules associated with a module (prerequisites and/or preclusion modules), so that I can see what other modules will be affected by changes to one of them.
 
 3. As a user, I want to see how many students belong to a certain group, so that I can find out how many will be affected by a change to modules in their group.
 The criteria for such 'grouping' will be by:
@@ -89,7 +89,7 @@ These criteria include:
 
 11. As a user, I want be able to see modules usually taken together in the same semester so that I can figure out how to prevent class clashes for those modules.
 
-####Security:
+#### Security:
 1. As a user, I want to be able to create a user account, so that I can gain access to the system.
 
 2. As a user, I want to be able to login to the system, so that I can access the system.
@@ -100,7 +100,7 @@ These criteria include:
 
 5. As a super-admin, I want to be able to activate an account, so that I can approve a user's access to the system.
  
-###Higher-level requirements (Good to have)
+### Higher-level requirements (Good to have)
 
 1. As a user, I want be able to see the general time gap between prerequisite modules (taken in any semester) and the target module (for a specified semester), so that it can help professors gauge how much of the prerequisite knowledge have the students retained.
 
