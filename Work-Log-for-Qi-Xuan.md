@@ -42,9 +42,9 @@
 * Project setup (Travis, Heroku, Database)
 
 ### Individual
-* Set up Database
-* Translate CSV to SQL statements
-* Coded functions for templates
+* Set up Database <code>[ddd21cd](https://github.com/nus-mtp/cs-modify/pull/1/commits/ddd21cd22d1c07984592d85cba08d8a11c3c2ba1)</code>
+* Translate CSV to SQL statements <code>[51e4181](https://github.com/nus-mtp/cs-modify/pull/1/commits/51e41815e5cd985d500732cb940ae0b29b7b6f76)</code>
+* Coded function for templates to get number of students planning to take module <code>[721a453](https://github.com/nus-mtp/cs-modify/pull/1/commits/721a4530528abdc743a17663cd4a0b5d463a979f)</code>
 
 ## Week 6
 ### As a team
@@ -52,6 +52,7 @@
 * Did group code review
 
 ### Individual
+In [Pull Request #8](https://github.com/nus-mtp/cs-modify/pull/8): <code>[d3e55b0](https://github.com/nus-mtp/cs-modify/pull/8/commits/d3e55b0fbd950576a87171943d8c6f05a39d029f)</code>, <code>[964a71a]`(https://github.com/nus-mtp/cs-modify/pull/8/commits/964a71a6dedc34a3cb8a3a0d42b700b18648b38f)</code>
 * Backend code for Security #1: As a user, I want to be able to create a user account, so that I can gain access to the system.
 * Backend code for Security #2: As a user, I want to be able to login to the system, so that I can access the system.
 
@@ -60,13 +61,28 @@
 * Plan list of features for sprint 3
 
 ### Individual
-* Debugged some frontend and backend features
-* Debugging sessions and modifying test cases to accommodate the new sessions.
+* Debugged some frontend and backend features related to module deletion in commits: <code>[7d8411d](https://github.com/nus-mtp/cs-modify/pull/13/commits/7d8411de339ec2f37444eb075c196291e712d5f7)</code>, <code>[b559421](https://github.com/nus-mtp/cs-modify/pull/13/commits/b5594215b702d3fd1d5d0eb2357b1362d8a715ce)</code>
+* Started debugging [Issue #12](https://github.com/nus-mtp/cs-modify/issues/12): Sessions are shared across all users
 
 ## Week 8
 ### As a team
 * Plan list of features for sprint 4
 
 ### Individual
-* Implemented own sessions handler 
-* Re-modifying test cases to accommodate the newER sessions.
+Resolved [Issue #12](https://github.com/nus-mtp/cs-modify/issues/12) In [Pull Request #19](https://github.com/nus-mtp/cs-modify/pull/19) by 
+* Implementing own sessions handler <code>[1e28941](https://github.com/nus-mtp/cs-modify/pull/19/commits/1e28941b6f578923aef37c69aa4b63ee2692b4e6)</code>
+* Re-modified test cases to accommodate the new sessions. <code>[fa82a69](https://github.com/nus-mtp/cs-modify/pull/19/commits/fa82a692a6135b86990c0f39a7145dd5f22bd4d9)</code>
+
+## Week 9
+### As a team
+* Plan list of features for sprint 5
+
+### Individual
+In [Pull Request #36](https://github.com/nus-mtp/cs-modify/pull/36): 
+* Implemented code for High Level #9: "As a user, I want to mark modules as 'starred', so that I can easily access these modules whenever I want." <code>[c88be3a](https://github.com/nus-mtp/cs-modify/pull/36/commits/c88be3a8cbd4902b8545687bf747e2fc8ee78a59)</code>, <code>[53113a7](https://github.com/nus-mtp/cs-modify/pull/36/commits/53113a77f07c030459bcc3dc8b88730368a2a693)</code>
+
+In [Pull Request #44](https://github.com/nus-mtp/cs-modify/pull/44): 
+* Display username in navbar <code>[e81d647](https://github.com/nus-mtp/cs-modify/pull/44/commits/e81d64778e2f271510c13af101ef0e7db8316b38)</code>
+
+In [Pull Request #52](https://github.com/nus-mtp/cs-modify/pull/52): 
+* Breadcrumbs <code>[0620e48](https://github.com/nus-mtp/cs-modify/pull/52/commits/0620e48f724f9d7eb0d02fc31d86363f0aab9d2d)</code>
