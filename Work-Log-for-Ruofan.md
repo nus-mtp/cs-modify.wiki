@@ -81,3 +81,13 @@ Other changes:
 ### Individual
 * Implemented frontend & backend codes for 'Modules Taken Prior To Others' page
 * Edited backend for 'Modified Modules' page to sync with UI changes
+
+## Week 9
+### As a team
+* Plan list of features for sprint 5
+
+### Individual
+* Implemented various fixes and refinements for the view module and edit module pages
+* Implemented bar and pie charts to visualise student enrollment statistics (both overall and for a target module in an AY-Sem)
+* Implemented bar chart to visualise the quota and demand for a module in each AY-Sem
+
