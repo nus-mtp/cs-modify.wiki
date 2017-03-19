@@ -161,4 +161,10 @@ Refer to [Pull Request #50](https://github.com/nus-mtp/cs-modify/pull/50):
 * Implemented bar chart in Module Overview page to visualise the quota and demand for a module in each AY-Sem
     * Refer to commit [d6916c4](https://github.com/nus-mtp/cs-modify/pull/50/commits/d6916c4d2ed31abdef5a569db3539bcd22761b39)
 
+Other changes:
+* Fixed [Issue #43](https://github.com/nus-mtp/cs-modify/issues/43). Modified Module Details for a target module now shows all the original details and modified details
+    * Refer to commit [4033b9d](https://github.com/nus-mtp/cs-modify/commit/4033b9d0c2a92352afc35c4d8be67fb5a0e5ce6c), [a9db116](https://github.com/nus-mtp/cs-modify/commit/a9db1162a46ba20ebe94436b78b8397e35c8d990)
+* Fixed [Issue #47](https://github.com/nus-mtp/cs-modify/issues/47). 404 page is now rendered when the URL of Modified Modules page contains an invalid module code or modify type 
+    * Refer to commit [55064a8](https://github.com/nus-mtp/cs-modify/commit/55064a894ab279db01eb18c851d88962aa3dd5a2)
+
 ***
