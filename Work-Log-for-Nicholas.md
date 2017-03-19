@@ -73,3 +73,13 @@ and with respect to all modules.
 * Backend code for High Level 2: Get list of students who plan to take a certain module
 * Backend code for High Level 5: Find pairs of modules that do not have any student that are planning to take both at the same semester.  
 * Python script to automatic clean and repopulate database.
+
+## Week 9
+### As a team
+* Plan list of features for sprint 5
+
+### Individual
+* Backend code for High Level 4: See what modules students have taken before they go for internship
+* Parsing preclusion from CSV file into SQL file to populate the database
+* Implemented Queries 2: View all other modules associated with a module (prerequisite and preclusion)
+* Implemented High Level 8: See all modules with a specified class size
