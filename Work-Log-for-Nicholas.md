@@ -80,4 +80,4 @@
 * Commit <code>[1483290](https://github.com/nus-mtp/cs-modify/commit/1483290b80f94122601cacf994086e40db5b5d4f), [656119c](https://github.com/nus-mtp/cs-modify/commit/656119c65ab513c79a4d577f30fee2e91d8a19be)</code>: Backend code for High Level 4: See what modules students have taken before they go for internship
 * Commit <code>[c2b2e17](https://github.com/nus-mtp/cs-modify/pull/53/commits/c2b2e1712a3c89896ea8517f77572df58547c472)</code>: Parsing preclusion from CSV file into SQL file to populate the database
 * Implemented Queries 2: View all other modules associated with a module (prerequisite and preclusion) via Pull Request [#53](https://github.com/nus-mtp/cs-modify/pull/53)
-* Implemented High Level 8: See all modules with a specified class size
+* Implemented High Level 8: See all modules with a specified class size via Pull Request [#49](https://github.com/nus-mtp/cs-modify/pull/49)
