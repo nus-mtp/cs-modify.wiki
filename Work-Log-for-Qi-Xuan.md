@@ -52,7 +52,7 @@
 * Did group code review
 
 ### Individual
-In [Pull Request #8](https://github.com/nus-mtp/cs-modify/pull/8): <code>[d3e55b0](https://github.com/nus-mtp/cs-modify/pull/8/commits/d3e55b0fbd950576a87171943d8c6f05a39d029f)</code>, <code>[964a71a]`(https://github.com/nus-mtp/cs-modify/pull/8/commits/964a71a6dedc34a3cb8a3a0d42b700b18648b38f)</code>
+In [Pull Request #8](https://github.com/nus-mtp/cs-modify/pull/8): <code>[d3e55b0](https://github.com/nus-mtp/cs-modify/pull/8/commits/d3e55b0fbd950576a87171943d8c6f05a39d029f)</code>, <code>[964a71a](https://github.com/nus-mtp/cs-modify/pull/8/commits/964a71a6dedc34a3cb8a3a0d42b700b18648b38f)</code>
 * Backend code for Security #1: As a user, I want to be able to create a user account, so that I can gain access to the system.
 * Backend code for Security #2: As a user, I want to be able to login to the system, so that I can access the system.
 
