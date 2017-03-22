@@ -64,11 +64,20 @@
 * Integrated backend code for overlapping modules with frontend code
 
 ## Week 8
-###As a team
+### As a team
 
 * Plan list of features for sprint 4
 
-###Individual
+### Individual
 
 * Implement UI fixes from UI issues raised from Usability Heuristics Evaluation
 * Implement front end for students affected by module page
+
+## Week 9
+### As a team
+
+* Plan list of features for sprint 5
+
+### Individual
+
+* 
