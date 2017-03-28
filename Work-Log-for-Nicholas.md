@@ -81,3 +81,11 @@
 * Commit <code>[c2b2e17](https://github.com/nus-mtp/cs-modify/pull/53/commits/c2b2e1712a3c89896ea8517f77572df58547c472)</code>: Parsing preclusion from CSV file into SQL file to populate the database
 * Implemented Queries 2: View all other modules associated with a module (prerequisite and preclusion) via Pull Request [#53](https://github.com/nus-mtp/cs-modify/pull/53)
 * Implemented High Level 8: See all modules with a specified class size via Pull Request [#49](https://github.com/nus-mtp/cs-modify/pull/49)
+
+## Week 10
+### As a team
+* Plan list of features for sprint 6
+
+### Individual
+* Commit <code>[ffbc3a3](https://github.com/nus-mtp/cs-modify/commit/ffbc3a33db49860069208eed987c4c363d416593)</code>: Implemented backend code for getting overlapping modules in specified ay-sem for specified module
+* Fixes Issues #42 and #57 via Pull Request [#75](https://github.com/nus-mtp/cs-modify/pull/75)
