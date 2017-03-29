@@ -42,8 +42,8 @@
 * Project setup (Travis, Heroku, Database)
 
 ### Individual
-* Coded UI sites
-* Translated python code into HTML templates
+* Coded UI sites 586dcd94c47d914776e4936804f70fc3a7c03fa6
+* Commits: 92c225b4eaa26031afc7085a74a4b7c64c84391f Translated python code into HTML templates
 
 ## Week 6
 ### As a team
@@ -52,7 +52,7 @@
 * Did group code review
 
 ### Individual
-* Wrote Edit Module page
+* Wrote Edit Module page Commit: a768ef6bc86b3a67329237e6e6db1616b3df280c
 
 ## Week 7
 ### As a team
@@ -61,7 +61,7 @@
 
 ### Individual
 * Wrote overlapping modules html page
-* Integrated backend code for overlapping modules with frontend code
+* Integrated backend code for overlapping modules with frontend code commit: 1caaaf056c53f6c30cfbdee63c30a37f05d9b406
 
 ## Week 8
 ### As a team
@@ -71,7 +71,8 @@
 ### Individual
 
 * Implement UI fixes from UI issues raised from Usability Heuristics Evaluation
-* Implement front end for students affected by module page
+* Implement front end for students affected by module page Commit: 0f99201630fe0de9ce5862487c4e2ad4315df896 
+* Implement front end for non-overlapping modules page: 342565cd4d5cf6f192ffbb3acd4d273da46effe6
 
 ## Week 9
 ### As a team
@@ -80,4 +81,4 @@
 
 ### Individual
 
-* 
+*  Restyled View modules/Edit modules/View individual module mounting/Edit individual mounting pages according to feedback. Commit: 7e5f44da668b50b25bc6c8dfd1fe9a4d98940b36
