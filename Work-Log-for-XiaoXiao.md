@@ -81,4 +81,4 @@
 
 ### Individual
 
-*  Restyled View modules/Edit modules/View individual module mounting/Edit individual mounting pages according to feedback. Commit: 7e5f44da668b50b25bc6c8dfd1fe9a4d98940b36
+*  UI Fixes <code>[#74](https://github.com/nus-mtp/cs-modify/pull/74)</code> <code>[#72](https://github.com/nus-mtp/cs-modify/pull/72)</code>
