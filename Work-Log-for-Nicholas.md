@@ -87,5 +87,5 @@
 * Plan list of features for sprint 6
 
 ### Individual
-* Commit <code>[ffbc3a3](https://github.com/nus-mtp/cs-modify/commit/ffbc3a33db49860069208eed987c4c363d416593)</code>: Implemented backend code for getting overlapping modules in specified ay-sem for specified module (This also fixes issue [#59](https://github.com/nus-mtp/cs-modify/issues/59)
+* Commit <code>[ffbc3a3](https://github.com/nus-mtp/cs-modify/commit/ffbc3a33db49860069208eed987c4c363d416593)</code>: Implemented backend code for getting overlapping modules in specified ay-sem for specified module (This also fixes issue [#59](https://github.com/nus-mtp/cs-modify/issues/59))
 * Fixes Issues #42 and #57 via Pull Request [#75](https://github.com/nus-mtp/cs-modify/pull/75)
