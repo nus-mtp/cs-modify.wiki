@@ -86,3 +86,25 @@ In [Pull Request #44](https://github.com/nus-mtp/cs-modify/pull/44):
 
 In [Pull Request #52](https://github.com/nus-mtp/cs-modify/pull/52): 
 * Breadcrumbs <code>[0620e48](https://github.com/nus-mtp/cs-modify/pull/52/commits/0620e48f724f9d7eb0d02fc31d86363f0aab9d2d)</code>
+
+## Week 10
+### As a team
+* Plan list of features for sprint 6
+
+### Individual
+In [Pull Request #73](https://github.com/nus-mtp/cs-modify/pull/73):
+* Started on Queries #10: "As a user, I want to be able to filter modules by some criteria, so that I can restrict my view of modules to aid in module planning." 
+* Adding focus areas to module listing page in <code>[76564d](https://github.com/nus-mtp/cs-modify/pull/73/commits/76564d876ae1c0dba17363ea72ad5da52b7518e9)</code>
+In [Pull Request #80](https://github.com/nus-mtp/cs-modify/pull/80):
+* Populate database with 600 dummy students for demo realism purposes.
+
+## Week 11
+### As a team
+* Plan list of features for sprint 7
+
+### Individual
+In [Pull Request #80](https://github.com/nus-mtp/cs-modify/pull/80):
+* Edited test cases to test for students dynamically, rather than hard-coded values. <code>[866823](https://github.com/nus-mtp/cs-modify/pull/80/commits/866823d6f7768064fa9a644c07baa662244105b0)</code>
+
+In [Pull Request #85](https://github.com/nus-mtp/cs-modify/pull/85):
+* Continued with Queries#10: Added filtering to the module listing page.
