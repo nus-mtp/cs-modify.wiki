@@ -93,5 +93,29 @@
 * Added some UI changes and 'Modules Taken Before Internship' UI page via pull request [#34](https://github.com/nus-mtp/cs-modify/pull/34), which also addresses UI-implementation-request issue ticket [#29](https://github.com/nus-mtp/cs-modify/issues/29)
 * Resolved issue [#22](https://github.com/nus-mtp/cs-modify/issues/22) by renaming the module mounting navigation buttons with commits <code>[e30b0b3](https://github.com/nus-mtp/cs-modify/commit/e30b0b307b4860cc6315c38a399d4321d7b874fc)</code>, <code>[64ca9d3](https://github.com/nus-mtp/cs-modify/commit/64ca9d3bc6dbec6af69ead55d7e83edeb4b43093)</code>, <code>[fccd50a](https://github.com/nus-mtp/cs-modify/commit/fccd50a334769d68dbba0bc2517817f0e8fe452b)</code>
 * Resolved issue [#33](https://github.com/nus-mtp/cs-modify/issues/33) by restyling the custom 404 error page with commit <code>[aaba1e2](https://github.com/nus-mtp/cs-modify/commit/aaba1e21f20c64bd7a52e8f3908154618f29583a)</code>
-* Resolved issue [#38](https://github.com/nus-mtp/cs-modify/issues/38) by adding important element IDs to sidebar elements with commit <code>[2d08b20](https://github.com/nus-mtp/cs-modify/commit/2d08b205e7b9e74cc9d4fc26ee95b594557af551)</code>
-* Resolved issue [#51](https://github.com/nus-mtp/cs-modify/issues/51) by adding a logout prompt script with commits <code>[afeb9fa](https://github.com/nus-mtp/cs-modify/commit/afeb9faa1df06d381e3f7a3f022fe4cf0d625bca)</code> and <code>[edd8df5](https://github.com/nus-mtp/cs-modify/commit/edd8df54fcb8131692269ec5684719f87081db51)</code>
+* Revamped UI for viewing Modified Modules with pull request [#55](https://github.com/nus-mtp/cs-modify/pull/55), which also resolves issues [#38](https://github.com/nus-mtp/cs-modify/issues/38), [#41](https://github.com/nus-mtp/cs-modify/issues/41) and [#51](https://github.com/nus-mtp/cs-modify/issues/51)
+
+## Week 10
+### As a team
+* Plan list of final features/to-dos for sprint 6
+
+### Individual
+* Override default 404-page rendering with commit <code>[3393fa5](https://github.com/nus-mtp/cs-modify/commit/3393fa51b33f216bb99fec8ed9064c627cdc015d)</code>
+* Revised UI for login/registration interface with commit <code>[6806e59](https://github.com/nus-mtp/cs-modify/commit/6806e591e621c58b14b9854d9a830469c196d21c)</code>
+* Added app logo and favicon with commit <code>[bcc2da3](https://github.com/nus-mtp/cs-modify/commit/bcc2da32178eedc94ee0d78d8ab1844aa05c6401)</code>
+
+## Week 11
+### As a team
+* Plan list of final features/to-dos for sprint 7
+
+### Individual
+* Added interfaces for editing module prerequisites & preclusions with pull request [#84](https://github.com/nus-mtp/cs-modify/pull/84), which also resolves issues [#46](https://github.com/nus-mtp/cs-modify/issues/46) and [#82](https://github.com/nus-mtp/cs-modify/issues/82)
+* Added files required for setting up Vagrant with pull request [#86](https://github.com/nus-mtp/cs-modify/pull/86)
+
+## Week 12
+### As a team
+* Plan list of features for sprint 8
+
+### Individual
+* Added UI for Database Migration view with pull request [#90](https://github.com/nus-mtp/cs-modify/pull/90), which also resolves issues [#77](https://github.com/nus-mtp/cs-modify/issues/77) and [#78](https://github.com/nus-mtp/cs-modify/issues/78)
+* Added documentations with commits <code>[56e00e9](https://github.com/nus-mtp/cs-modify/commit/56e00e9eff1af5175526f8b7ae4930e93ce06c91)</code>, <code>[a15db1b](https://github.com/nus-mtp/cs-modify/commit/a15db1b8960595e4352f6f44c562b82a5a81c5e9)</code> and <code>[3906aaa](https://github.com/nus-mtp/cs-modify/commit/3906aaa215e48b016ae2c0383510994a887f2a70)</code>
