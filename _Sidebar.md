@@ -1,6 +1,10 @@
 ## Table of Contents
 * [Project Design](https://github.com/nus-mtp/cs-modify/wiki/Project-Design)
 * [Software Requirements](https://github.com/nus-mtp/cs-modify/wiki/Software-Requirements)
+* Project Evaluations
+  * Usability Evaluations
+  * Performance Evaluation
+  * Security Evaluation
 * Work Logs  
   * [Work Log for Guo Qiang](https://github.com/nus-mtp/cs-modify/wiki/Work-Log-for-Guo-Qiang)
   * [Work Log for Nicholas](https://github.com/nus-mtp/cs-modify/wiki/Work-Log-for-Nicholas)
