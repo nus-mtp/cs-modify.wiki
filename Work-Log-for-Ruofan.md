@@ -178,6 +178,42 @@ Refer to [Pull Request #76](https://github.com/nus-mtp/cs-modify/pull/76):
 * Fixed [Issue #66](https://github.com/nus-mtp/cs-modify/issues/66), [#69](https://github.com/nus-mtp/cs-modify/issues/69), [#71](https://github.com/nus-mtp/cs-modify/issues/71) for all pages with GET inputs. Any URL with invalid or missing inputs will return 404 page instead of crashing the app.
     * Refer to commit [e44ba42](https://github.com/nus-mtp/cs-modify/pull/76/commits/e44ba420de7bd124cadf6aa987e7a59e1251c32a), [a196d8b](https://github.com/nus-mtp/cs-modify/pull/76/commits/a196d8b741fcb1865bc41dce18f70dd9201e9595), [c320c93](https://github.com/nus-mtp/cs-modify/pull/76/commits/c320c937a2439384e42be476112e999c78d9eef5), [0d9a274](https://github.com/nus-mtp/cs-modify/pull/76/commits/0d9a2745aca1c7cdb7dc458ea2c2bd95603c7967), [f791a52](https://github.com/nus-mtp/cs-modify/pull/76/commits/f791a52d9846c5093165f1ac59252b3adef0ee3d)
 * Implemented POST validation for some pages (edit, restore, internship and non-overlap)
-    * Refer to commit [bad59be](https://github.com/nus-mtp/cs-modify/pull/76/commits/bad59be942ed733333e5e3926ee8255410a5e54c), [45d9c17](https://github.com/nus-mtp/cs-modify/pull/76/commits/45d9c171fb3abcde1fd5cf140ff383d6a008cb25), [e6075d8](https://github.com/nus-mtp/cs-modify/pull/76/commits/e6075d8ceb390be45aa181fd40989aedb38cf5a7)
+    * Refer to commit [bad59be](https://github.com/nus-mtp/cs-modify/pull/76/commits/bad59be942ed733333e5e3926ee8255410a5e54c), [45d9c17](https://github.com/nus-mtp/cs-modify/pull/76/commits/45d9c171fb3abcde1fd5cf140ff383d6a008cb25), [e6075d8](https://github.com/nus-mtp/cs-modify/pull/76/commits/e6075d8ceb390be45aa181fd40989aedb38cf5a7), [0617496](https://github.com/nus-mtp/cs-modify/pull/76/commits/0617496d2dbdddc8fc52a271b5ddf7a234c4d269)
+* Did some code refactoring in backend classes
+    * Refer to commit [668d714](https://github.com/nus-mtp/cs-modify/pull/76/commits/668d714f3afe75ddc544b23370d849fc3466b945), [7913c3d](https://github.com/nus-mtp/cs-modify/pull/76/commits/7913c3d07f9d57a1a5dc39fdf39644adc7c1d3d2)
+
+Refer to [Pull Request #79](https://github.com/nus-mtp/cs-modify/pull/79):
+* Created Delete Module page ([Issue #70](https://github.com/nus-mtp/cs-modify/issues/66)) and removed delete buttons from module listing.
+    * Refer to commit [4dcdc5e](https://github.com/nus-mtp/cs-modify/pull/79/commits/4dcdc5eeefeb980422b8f7660d7d6ffc7c24490e), [82db8eb](https://github.com/nus-mtp/cs-modify/pull/79/commits/82db8ebcfa152cbb65dded21b8d6a1ee23b37ce9)
+* Minor hyperlink changes/additions in UI
+    * Refer to commit [4e2dfeb](https://github.com/nus-mtp/cs-modify/pull/79/commits/4e2dfebb450335af6a1227968f6c1613da5c8bc2), [1c7535f](https://github.com/nus-mtp/cs-modify/pull/79/commits/1c7535f15d56f5ee2c87249408e05706ad95cc7f)
+
+***
+
+## Week 11
+### As a team
+* Plan list of final features/to-dos for sprint 7
+
+### Individual
+Refer to [Pull Request #81](https://github.com/nus-mtp/cs-modify/pull/81):
+* Implemented the 'Edit All Mountings and Quotas' page for modifying multiple mountings and quotas at the same time.
+
+Refer to [Pull Request #87](https://github.com/nus-mtp/cs-modify/pull/87):
+* Added module search box that allows the user to directly go to the Module Overview page of any module. Auto-completes the module code/name that the user types.
+    * Refer to commit [f37bce1](https://github.com/nus-mtp/cs-modify/pull/81/commits/f37bce1f1f6c904d1a02cc8b9517d71efc89ecf9), [ef83df3](https://github.com/nus-mtp/cs-modify/pull/87/commits/ef83df33bac3aa40875b7765cee4229dbb5977c4), [edcc956](https://github.com/nus-mtp/cs-modify/pull/87/commits/edcc9566292a48408277f9e26b8c3ef98bd3fee2)
+* Added quota columns and number of students columns to the mounting tables
+    * Refer to commit [3237f77](https://github.com/nus-mtp/cs-modify/pull/87/commits/3237f77065026283d3e495366edb8379bc2db708), [d98cffd](https://github.com/nus-mtp/cs-modify/pull/87/commits/d98cffdef33e5adf79d5ff5e5ce1c32b28c142e7), [ba0b3b8](https://github.com/nus-mtp/cs-modify/pull/87/commits/ba0b3b8b701c4c989766b2d1964bee44e6cc2954), [4923fea](https://github.com/nus-mtp/cs-modify/pull/87/commits/4923fea0f3f38cb0c28e00720318fbe4d79182bd), [c052d78](https://github.com/nus-mtp/cs-modify/pull/87/commits/c052d780ef414b8302a56ff6346a7b348994acc5)
+* Fixed bug where quota cannot sort properly
+    * Refer to commit [3237f77](https://github.com/nus-mtp/cs-modify/pull/87/commits/3237f77065026283d3e495366edb8379bc2db708), [d98cffd](https://github.com/nus-mtp/cs-modify/pull/87/commits/d98cffdef33e5adf79d5ff5e5ce1c32b28c142e7), [51d3751](https://github.com/nus-mtp/cs-modify/pull/87/commits/51d37510aa3c387377de62ac8866e1bcee7e721a), [5ed3fec](https://github.com/nus-mtp/cs-modify/pull/87/commits/5ed3fec0c804f69c80bccaf74012f00d8b9f617e)
+* Added oversubscribed warning icon to warn user that module is oversubscribed
+    * Refer to commit [3803576](https://github.com/nus-mtp/cs-modify/pull/87/commits/3803576d5cb04009136c8cf2bdd5762b3e0897d6), [94658fb](https://github.com/nus-mtp/cs-modify/pull/87/commits/94658fbb09844c7daf60edc307a36a683ea9ec8a), [8b7a79f](https://github.com/nus-mtp/cs-modify/pull/87/commits/8b7a79f3d45015d48fed08c8a19eb410510b1db0), [c7c545d](https://github.com/nus-mtp/cs-modify/pull/87/commits/c7c545d088a7ce84e14641de1373a44342d7ef5d)
+* Added ay-sem selection for Overlapping Mods, Oversubscribed Mods, and Prior Mods Taken
+    * Refer to commit [aedd541](https://github.com/nus-mtp/cs-modify/pull/87/commits/aedd5418711df6730f00b9d717efa3bf68e037bf), [fc7c7ba](https://github.com/nus-mtp/cs-modify/pull/87/commits/fc7c7baf5cbab0ec0d000252caf399ea10ae4ffa), [e8cf715](https://github.com/nus-mtp/cs-modify/pull/87/commits/e8cf715db61f57858c00864b03c4cf26668a0301)
+* Added loading icon for all tables that have slow loading time
+    * Refer to commit [c4cfde7](https://github.com/nus-mtp/cs-modify/pull/87/commits/c4cfde7ac3059353ad871852131f627efefef089), [3905282](https://github.com/nus-mtp/cs-modify/pull/87/commits/39052829a14bbbb136875eb37949ba7648734db5)
+* Reworked oversubscribed mod backend
+    * Refer to commit [7487257](https://github.com/nus-mtp/cs-modify/pull/87/commits/74872570adb69977627ae31b4dcdbb607eebedd6)
+* Added modal popup for actions in module overview and aysem view
+    * Refer to commit [1916cd0](https://github.com/nus-mtp/cs-modify/pull/87/commits/1916cd0c2a8fe9ead47c0418e12600f607e1a4a5), [9428502](https://github.com/nus-mtp/cs-modify/pull/87/commits/9428502eb25e2e7700262f65e562d42348c4f143), [c9cd000](https://github.com/nus-mtp/cs-modify/pull/87/commits/c9cd0009d23b65e1e1afb547cea4e0405cb2b746)
 
 ***
