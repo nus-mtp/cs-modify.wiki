@@ -168,3 +168,16 @@ Other changes:
     * Refer to commit [55064a8](https://github.com/nus-mtp/cs-modify/commit/55064a894ab279db01eb18c851d88962aa3dd5a2)
 
 ***
+
+## Week 10
+### As a team
+* Plan list of final features/to-dos for sprint 6
+
+### Individual
+Refer to [Pull Request #76](https://github.com/nus-mtp/cs-modify/pull/76):
+* Fixed [Issue #66](https://github.com/nus-mtp/cs-modify/issues/66), [#69](https://github.com/nus-mtp/cs-modify/issues/69), [#71](https://github.com/nus-mtp/cs-modify/issues/71) for all pages with GET inputs. Any URL with invalid or missing inputs will return 404 page instead of crashing the app.
+    * Refer to commit [e44ba42](https://github.com/nus-mtp/cs-modify/pull/76/commits/e44ba420de7bd124cadf6aa987e7a59e1251c32a), [a196d8b](https://github.com/nus-mtp/cs-modify/pull/76/commits/a196d8b741fcb1865bc41dce18f70dd9201e9595), [c320c93](https://github.com/nus-mtp/cs-modify/pull/76/commits/c320c937a2439384e42be476112e999c78d9eef5), [0d9a274](https://github.com/nus-mtp/cs-modify/pull/76/commits/0d9a2745aca1c7cdb7dc458ea2c2bd95603c7967), [f791a52](https://github.com/nus-mtp/cs-modify/pull/76/commits/f791a52d9846c5093165f1ac59252b3adef0ee3d)
+* Implemented POST validation for some pages (edit, restore, internship and non-overlap)
+    * Refer to commit [bad59be](https://github.com/nus-mtp/cs-modify/pull/76/commits/bad59be942ed733333e5e3926ee8255410a5e54c), [45d9c17](https://github.com/nus-mtp/cs-modify/pull/76/commits/45d9c171fb3abcde1fd5cf140ff383d6a008cb25), [e6075d8](https://github.com/nus-mtp/cs-modify/pull/76/commits/e6075d8ceb390be45aa181fd40989aedb38cf5a7)
+
+***
