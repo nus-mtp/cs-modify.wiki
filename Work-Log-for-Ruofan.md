@@ -217,3 +217,16 @@ Refer to [Pull Request #87](https://github.com/nus-mtp/cs-modify/pull/87):
     * Refer to commit [1916cd0](https://github.com/nus-mtp/cs-modify/pull/87/commits/1916cd0c2a8fe9ead47c0418e12600f607e1a4a5), [9428502](https://github.com/nus-mtp/cs-modify/pull/87/commits/9428502eb25e2e7700262f65e562d42348c4f143), [c9cd000](https://github.com/nus-mtp/cs-modify/pull/87/commits/c9cd0009d23b65e1e1afb547cea4e0405cb2b746)
 
 ***
+
+## Week 12
+### As a team
+* Plan list of final features/to-dos for sprint 8
+
+### Individual
+* Added input validation for user ID and password, to prevent format string error ([Issue #89](https://github.com/nus-mtp/cs-modify/issues/89))
+    * Refer to commit [cde09e8](https://github.com/nus-mtp/cs-modify/pull/94/commits/cde09e88902431db82d7605a821fab9951011094)
+* Conduct stress testing for the application using Apache Benchmark
+* Fixed [Issue #96](https://github.com/nus-mtp/cs-modify/issues/96) by ensuring that database functions can catch error and retry after 1 second when a database query failed
+    * Refer to commit [d089fda](https://github.com/nus-mtp/cs-modify/pull/95/commits/d089fda599eed8e39f40494b6e53572365dff62e)
+
+***
