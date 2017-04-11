@@ -97,3 +97,13 @@
 ### Individual
 * Backend code for editing prerequisite and preclusions via Pull Request [#84](https://github.com/nus-mtp/cs-modify/pull/84)
 * Backend code to satisfy issue [#78](https://github.com/nus-mtp/cs-modify/issues/78) via Pull Request [#90](https://github.com/nus-mtp/cs-modify/pull/90)
+
+## Week 12
+### As a team
+* Plan list of features for sprint 8
+* Settled all pull requests
+
+### Individual
+* Created the SUS Survey
+* Tested application with ZAP
+* Created the draft for the security report
