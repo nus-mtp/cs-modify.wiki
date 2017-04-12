@@ -107,3 +107,11 @@
 * Created the SUS Survey
 * Tested application with ZAP
 * Created the draft for the security report
+
+## Week 13
+### As a team
+* Project Documentation
+
+### Individual
+* Created video for STEPS and project website
+* Completed Security Evaluation Report
