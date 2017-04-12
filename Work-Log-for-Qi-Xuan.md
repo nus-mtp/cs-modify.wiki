@@ -107,4 +107,22 @@ In [Pull Request #80](https://github.com/nus-mtp/cs-modify/pull/80):
 * Edited test cases to test for students dynamically, rather than hard-coded values. <code>[866823](https://github.com/nus-mtp/cs-modify/pull/80/commits/866823d6f7768064fa9a644c07baa662244105b0)</code>
 
 In [Pull Request #85](https://github.com/nus-mtp/cs-modify/pull/85):
-* Continued with Queries#10: Added filtering to the module listing page.
+* Continued with Queries #10: Added filtering to the module listing page.
+
+
+## Week 12
+### As a team
+* Plan list of features for sprint 8
+* Settled all pull requests
+
+### Individual
+In [Pull Request #95](https://github.com/nus-mtp/cs-modify/pull/95):
+* Added some error handling to database calls to prevent app from crashing after malicious/bad query. <code>[fa2b2b](https://github.com/nus-mtp/cs-modify/pull/95/commits/fa2b2b46e975001db1d6d048cad053b9dd40b04e)</code>
+
+## Week 13
+### As a team
+* Project Documentation
+
+### Individual
+* Final edits to schema and ER diagram.
+* Wrote CHANGELOG.md
