@@ -71,7 +71,7 @@ View link: https://drive.google.com/open?id=0B_c3EwcOyXsZclBEbVVsTUVPVEE
 
 View link: https://drive.google.com/open?id=0B_c3EwcOyXsZMS0tMGJpX0hpemM
 
-[[screenshots/editall.PNG]]
+[[screenshots/editall.png]]
 
 View link: https://drive.google.com/open?id=0B16vsMqHnVPxMFFTVllnaUxsSkk
 
@@ -161,7 +161,7 @@ These criteria include:
 
     View link: https://drive.google.com/open?id=0B_XZfqDthY7eVVQ1LVM0UTFwazQ
 
-    [[screenshots/sortnumberofstudents.PNG]]
+    [[screenshots/sortnumberofstudents.png]]
 
     View link: https://drive.google.com/open?id=0B16vsMqHnVPxc0pLT2Y0eV9aa1U
 
@@ -234,11 +234,11 @@ View link: https://drive.google.com/open?id=0B_c3EwcOyXsZYmdELS1SQmdVV2s
 
 7. As a user, I want to be able to migrate mounting data when a new AY has arrived, so that the mounting data shown in the system is always with respect to the current AY and the next AY.
 
-[[screenshots/ayhasended.PNG]]
+[[screenshots/ayhasended.png]]
 
 View link: https://drive.google.com/open?id=0B16vsMqHnVPxdzBIN2hxSGxtUnc
 
-[[screenshots/migration.PNG]]
+[[screenshots/migration.png]]
 
 View link: https://drive.google.com/open?id=0B16vsMqHnVPxUnU1a3hEYldTaGc
 
