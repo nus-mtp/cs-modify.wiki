@@ -2,7 +2,7 @@
 * [Project Design](https://github.com/nus-mtp/cs-modify/wiki/Project-Design)
 * [Software Requirements](https://github.com/nus-mtp/cs-modify/wiki/Software-Requirements)
 * Project Evaluations
-  * Usability Evaluations
+  * [Usability Evaluations](https://github.com/nus-mtp/cs-modify/wiki/Usability-Evaluation)
   * [Performance Evaluation](https://github.com/nus-mtp/cs-modify/wiki/Performance-Evaluation)
   * Security Evaluation
 * Work Logs  
