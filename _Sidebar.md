@@ -3,6 +3,9 @@
 * [Software Requirements](https://github.com/nus-mtp/cs-modify/wiki/Software-Requirements)
 * Project Evaluations
   * [Usability Evaluations](https://github.com/nus-mtp/cs-modify/wiki/Usability-Evaluation)
+    * [Heuristic Evaluation](https://github.com/nus-mtp/cs-modify/wiki/Usability-Evaluation#heuristic-evaluation)
+    * [System Usability Scale](https://github.com/nus-mtp/cs-modify/wiki/Usability-Evaluation#sus-system-usability-scale)
+    * [Think Aloud Protocol](https://github.com/nus-mtp/cs-modify/wiki/Usability-Evaluation#think-aloud-protocol)
   * [Performance Evaluation](https://github.com/nus-mtp/cs-modify/wiki/Performance-Evaluation)
   * [Security Evaluation](https://github.com/nus-mtp/cs-modify/wiki/Security-Evaluation)
 * Work Logs  
