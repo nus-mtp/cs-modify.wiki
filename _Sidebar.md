@@ -4,7 +4,7 @@
 * Project Evaluations
   * [Usability Evaluations](https://github.com/nus-mtp/cs-modify/wiki/Usability-Evaluation)
   * [Performance Evaluation](https://github.com/nus-mtp/cs-modify/wiki/Performance-Evaluation)
-  * Security Evaluation
+  * [Security Evaluation](https://github.com/nus-mtp/cs-modify/wiki/Security-Evaluation)
 * Work Logs  
   * [Work Log for Guo Qiang](https://github.com/nus-mtp/cs-modify/wiki/Work-Log-for-Guo-Qiang)
   * [Work Log for Nicholas](https://github.com/nus-mtp/cs-modify/wiki/Work-Log-for-Nicholas)
