@@ -3,7 +3,7 @@
 * [Software Requirements](https://github.com/nus-mtp/cs-modify/wiki/Software-Requirements)
 * Project Evaluations
   * Usability Evaluations
-  * Performance Evaluation
+  * [Performance Evaluation](https://github.com/nus-mtp/cs-modify/wiki/Performance-Evaluation)
   * Security Evaluation
 * Work Logs  
   * [Work Log for Guo Qiang](https://github.com/nus-mtp/cs-modify/wiki/Work-Log-for-Guo-Qiang)
