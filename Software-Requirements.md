@@ -21,7 +21,7 @@ We consulted our professor for advice for the project, since he has indicated hi
 
 #### CRUD:
 1. As a user, I want to be able to add modules to the system, so that I can introduce new modules in the curriculum.
-  * By adding, the user should supply ALL essential information for the modules, which includes:
+  * When adding a module, the user should supply the following essential information:
     * Module code
     * Module name
     * Modular credits
@@ -33,7 +33,7 @@ We consulted our professor for advice for the project, since he has indicated hi
 
 View link: https://drive.google.com/open?id=0B_c3EwcOyXsZQnJLTUxmTlFudzg
 
-2. As a user, I want to be able to see the mounting status of a module for a particular AY/Sem.
+2. As a user, I want to be able to see the mounting status of a module for a particular AY-Sem.
   * There are 3 possible mounting statuses:
     * Mounted
 
@@ -41,13 +41,13 @@ View link: https://drive.google.com/open?id=0B_c3EwcOyXsZQnJLTUxmTlFudzg
 
     View link: https://drive.google.com/open?id=0B_XZfqDthY7eUmtBNUxSbTAxYlk
 
-    * Unmounted (i.e. mounted in current AY/Sem, but not mounted in target AY/Sem)
+    * Unmounted (i.e. mounted in current AY-Sem, but not mounted in target AY-Sem)
 
     [[screenshots/viewmoduleunmounted.png]]
 
     View link: https://drive.google.com/open?id=0B_XZfqDthY7eeDdOampDRnE1T0k
 
-    * Not mounted (i.e. not mounted in current AY/Sem or target AY/Sem)
+    * Not mounted (i.e. not mounted in current AY-Sem or target AY-Sem)
 
     [[screenshots/viewmodulenotmounted.png]]
 
@@ -60,8 +60,8 @@ View link: https://drive.google.com/open?id=0B_c3EwcOyXsZQnJLTUxmTlFudzg
     * Module description
     * Preclusion
     * Prerequisite
-    * Mounting status (for an AY/Sem)
-    * Quota (for an AY/Sem)
+    * Mounting status (for an AY-Sem)
+    * Quota (for an AY-Sem)
 
 [[screenshots/editmodule.PNG]]
 
@@ -72,7 +72,10 @@ View link: https://drive.google.com/open?id=0B_c3EwcOyXsZclBEbVVsTUVPVEE
 View link: https://drive.google.com/open?id=0B_c3EwcOyXsZMS0tMGJpX0hpemM
 
 4. As a user, I want to be able to restore a module to its original state, so that I can revert unfavorable changes to a module in the curriculum.
-  * By ‘changes’, we refer to any information about a module, except the module code.
+  * The following information of a module can be restored:
+      * Mounting status
+      * Quota
+      * Module details (name/description/MC)
 
 [[screenshots/restoremodule.png]]
 
@@ -98,7 +101,7 @@ View link: https://drive.google.com/open?id=0B_XZfqDthY7eRC1jekhKdVJsYzQ
 
 View link: https://drive.google.com/open?id=0B_XZfqDthY7eUkpDdllwNWlGUVU
 
-3. As a user, I want to see how many students belong to a certain group, so that I can find out how many will be affected by a change to modules in their group.
+3. As a user, I want to see how many students belong to a certain group, so that I know the student population’s distribution across the different groups.
 The criteria for such 'grouping' will be by:
   * Focus Area
 
@@ -133,7 +136,7 @@ View link: https://drive.google.com/open?id=0B_XZfqDthY7eOEFDejQ3aVVYUU0
 
 View link: https://drive.google.com/open?id=0B_c3EwcOyXsZMS0tMGJpX0hpemM
 
-7. As a user, I want to get a count of all students whose study planners include a modified module (changed or removed) and/or fail to meet prerequisite(s) for the modified module, so that I can find out how many or which type of students are affected.
+7. As a user, I want to get a list of all students whose study planners include a modified module (changed or removed) and/or fail to meet prerequisite(s) for the modified module, so that I can notify them to change their plan.
 
 [[screenshots/studenttakingthismod.png]]
 
@@ -148,7 +151,6 @@ View link: https://drive.google.com/open?id=0B_c3EwcOyXsZb2Q4X2g1djhGRlE
 9. As a user, I want to be able to sort modules by some criteria, so that I can pay attention to different aspects for module planning.
 These criteria include:
   * Number of students (popularity)
-    * Note: only possible in oversubscribed modules
 
     [[screenshots/oversubscribedwithsort.PNG]]
 
@@ -235,6 +237,3 @@ View link: https://drive.google.com/open?id=0B_c3EwcOyXsZYmdELS1SQmdVV2s
 These criteria include:
   * Focus area
   * Focus primary/elective
-  * Semester offered
-
-6. As a user, I want to be able to get a list of students who plan to take a certain module with upcoming changes affecting it, so that I can notify them to change their plan.
