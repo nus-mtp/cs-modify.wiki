@@ -122,4 +122,101 @@ We used the 10 Neilsen’s Heuristics to evaluate our app, and obtained the foll
 
 ## Think Aloud Protocol
 
-(we have Prof Ooi’s input, left 1 more target (can grab a friend or something))
+For this exercise, participants were asked to picture themselves as module administrators. The participants were then asked to imagine themselves in the following scenarios.
+1.	You have just begun planning for modules and would like to begin by viewing the information for all modules.
+2.	You decide that a new module is needed and have to add it to the system.
+3.	After adding the module, you decide to edit that module.
+4.	You have made some changes to some modules and quotas, and would like to view what changes you have made.
+5.	You would like to find out which modules have too many students wanting to take them.
+6.	You want to start planning timetables and would like to find out which modules clash with a particular module.
+7.	To continue planning timetables, you would like to find which pairs of modules do not have any students that are taking both of them.
+8.	You would like to change a module and would like to see which students are affected by a change in that module.
+9.	You would like to see the trends in student enrolment and would thus like to access a summary of student information.  
+
+To avoid biasing the participants, use of certain keywords were avoided. For example, “which modules clash with a particular module” was used in favour of “overlapping modules”, the keyword used on the site.  
+
+This think aloud protocol was conducted on two (2) participants. For brevity, the full transcript of the protocol is omitted. The interaction of the users have been summarized below, with the key points and takeaways highlighted in **bold**.  
+
+Finally, an after action report is included, with possible actions for each key point and takeaway.
+
+### Participant A
+
+#### Viewing of Modules
+Registers and logs in successfully, clicks on the correct link, and successfully views the modules.
+#### Adding of Module
+After briefly looking around the module information page, returns to home page and correctly finds the add module page. Successfully adds a modules.
+#### Editing of Module
+Edited module general information. **Upon saving prerequisite change, slightly confused by (saved) message, as not sure whether he needs to click on Submit again.**
+#### View Changes to Modules
+**Looks for history of changes, looks in module information before moving to home page and finding it.** Views changes successfully.
+#### Check Oversubscribed Modules
+Accesses page and views oversubscribed modules successfully.
+#### Find Overlapping Modules
+Accesses page and views overlapping modules successfully.
+#### Find Non-Overlapping Modules
+Accesses page and views non-overlapping modules successfully.
+#### Find Students Affected By Module Changes
+**User was unable to find page**, instead accessing page for viewing modules prior taken to others.  
+**User was unsure of what ‘Module B’ on this page represents.**
+#### View Student Enrolment Information
+User was able to access the page and view student enrolment information successfully. **However, not all axis labels were rendered on the users screen.** This was resolved by changing to the pie chart view.
+
+### Participant B
+
+#### Viewing of Modules
+Registers and logs in successfully, clicks on the correct link, and successfully views the modules.
+
+#### Adding of Module
+Uses sidebar to access add module page, successfully adds a module.
+
+#### Editing of Module
+**User was confused about difference between editing general and specific module, until prompted to hover over the options.** Edited module quota successfully.
+
+#### View Changes to Modules
+User was able to locate and access page successfully.
+
+#### Check Oversubscribed Modules
+Accesses page and views oversubscribed modules successfully.
+
+#### Find Overlapping Modules
+Accesses page and views overlapping modules successfully.
+
+#### Find Non-Overlapping Modules
+Accesses page and views non-overlapping modules successfully.
+
+#### Find Students Affected By Module Changes
+Accesses page and views affected students successfully.
+
+#### View Student Enrolment Information
+User was able to access the page and view student enrolment information successfully. **However, user did not know that they were able to see the exact number of students by hovering over the chart until prompted.**
+
+### After Action Report
+In general, we found that the system fulfilled Nielsen’s heuristic of ‘Match between system and the real world’, with users successfully accessing most pages, even when keywords were not used in the scenarios.
+
+We also found that users started out slower, using the home page to move to each separate function initially but growing more comfortable as they used the site, using the breadcrumbs and sidebar to quickly enter the next function. We believe that the site has a comfortable learning curve for the user.
+
+A general comment was that the system could be somewhat cumbersome, with many clicks required to perform an activity, even for advanced users, who were only able to use the sidebar. This can be addressed in upcoming patches with keyboard shortcuts.
+
+#### Specific Comments:
+* Upon saving prerequisite change, User A was slightly confused by (saved) message, as not sure whether he needs to click on Submit again.
+
+Although we agree that it is confusing, the ‘(saved)’ message is needed in the current iteration as the user might cancel out of the edit page without realizing that prerequisite and preclusion changes have already been saved.
+This can be addressed in future patches by making the prerequisites only save upon the user clicking submit.
+* Looks for history of changes, looks in module information before moving to home page and finding it.
+
+It is a planned feature for module information to have a changelog to store changes and individual changes.
+* User A was unable to find ‘Students affected by Module’ page
+
+This will be addressed in future patches by making it a top level page as well.
+* User was unsure of what ‘Module B’ on this page represents.
+
+This has been addressed by adding of a brief help message underneath the heading that states ‘Shows all pairs of modules where module A is taken prior to module B’ and a table header for Module B in the table.
+* However, not all axis labels were rendered on the users screen.
+
+This was an unknown problem, and will be addressed in upcoming iterations. At present, however, hovering over the bars will provide the label, and the pie chart shows all the labels correctly, so it is not a high priority.
+* User was confused about difference between editing general and specific module, until prompted to hover over the options.
+
+Help messages already exist, however a user who does not hover over the buttons will be confused. We believe this to be a non-issue as users grow more experienced with the system. It can also be addressed with a more extensive user’s guide.
+* However, user did not know that they were able to see the exact number of students by hovering over the chart until prompted.
+
+We also believe this to be a non-issue as users grow more experienced with the system. Similarly, this can also be addressed with a more extensive user’s guide.
