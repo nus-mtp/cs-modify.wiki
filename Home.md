@@ -13,7 +13,7 @@ For developers who are interested in contributing towards this project, please r
 3. Project Evaluations
     - [Usability Evaluation](https://github.com/nus-mtp/cs-modify/wiki/Usability-Evaluation)
     - [Performance Evaluation](https://github.com/nus-mtp/cs-modify/wiki/Performance-Evaluation)
-    - Security Evaluation
+    - [Security Evaluation](https://github.com/nus-mtp/cs-modify/wiki/Security-Evaluation)
 4. Work Logs
     - [Work Log for Guo Qiang](https://github.com/nus-mtp/cs-modify/wiki/Work-Log-for-Guo-Qiang)
     - [Work Log for Nicholas](https://github.com/nus-mtp/cs-modify/wiki/Work-Log-for-Nicholas)
