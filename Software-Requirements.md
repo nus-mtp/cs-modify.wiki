@@ -1,9 +1,11 @@
 # SOFTWARE REQUIREMENTS
 ## The Goal of the Project
 Our project aims to **offer visualizations of data** (such as module demand, module demand history) and **simulations of data changes** (such as changes to class size, the dismounting of a module, changes to module prerequisites) to Module Administrators, so that it can **help them to plan modules more efficiently and conveniently**.
+<br><br>
 
 ## Requirement Gathering Process
 We consulted our professor for advice for the project, since he has indicated his experience in module planning.
+<br><br>
 
 ## Non-functional requirements
 1. Our program requires a persistent internet connection.
@@ -14,7 +16,7 @@ We consulted our professor for advice for the project, since he has indicated hi
 6. Our program’s database should be safe from penetration as a security measure.
 7. Our program should be general enough to accommodate modules outside of CS modules if given the data.
 8. Our program should not crash when encountering invalid inputs or queries.
-
+<br><br>
 
 ## Functional Requirements
 ### Basic requirements (MUST HAVES)
@@ -32,6 +34,7 @@ We consulted our professor for advice for the project, since he has indicated hi
 [[screenshots/addmodule.PNG]]
 
 View link: https://drive.google.com/open?id=0B_c3EwcOyXsZQnJLTUxmTlFudzg
+<br><br>
 
 2. As a user, I want to be able to see the mounting status of a module for a particular AY-Sem.
   * There are 3 possible mounting statuses:
@@ -52,6 +55,7 @@ View link: https://drive.google.com/open?id=0B_c3EwcOyXsZQnJLTUxmTlFudzg
     [[screenshots/viewmodulenotmounted.png]]
 
     View link: https://drive.google.com/open?id=0B_XZfqDthY7ebzg1cmIzeWFRVnc
+<br><br>
 
 3. As a user, I want to be able to edit a module in the system, so that I can change its information.
   * The information that can be edited includes:
@@ -74,7 +78,7 @@ View link: https://drive.google.com/open?id=0B_c3EwcOyXsZMS0tMGJpX0hpemM
 [[screenshots/editall.png]]
 
 View link: https://drive.google.com/open?id=0B16vsMqHnVPxMFFTVllnaUxsSkk
-
+<br><br>
 
 4. As a user, I want to be able to restore a module to its original state, so that I can revert unfavorable changes to a module in the curriculum.
   * The following information of a module can be restored:
@@ -85,13 +89,14 @@ View link: https://drive.google.com/open?id=0B16vsMqHnVPxMFFTVllnaUxsSkk
 [[screenshots/restoremodule.png]]
 
 View link: https://drive.google.com/open?id=0B_XZfqDthY7eQVpXcEcxX2NNdkk
+<br><br>
 
 5. As a user, I want to be able to delete a module that was manually added into the system, so that I can revert the creation of a new module.
 
 [[screenshots/deletemodule.PNG]]
 
 View link: https://drive.google.com/open?id=0B_c3EwcOyXsZeUNFeWNPR0VnVG8
-
+<br><br><br>
 
 #### Queries:
 1. As a user, I want to know how many students plan to take a certain module during a specific semester, so that I can decide if I want to mount it or not.
@@ -99,12 +104,14 @@ View link: https://drive.google.com/open?id=0B_c3EwcOyXsZeUNFeWNPR0VnVG8
 [[screenshots/numstudentsplan.png]]
 
 View link: https://drive.google.com/open?id=0B_XZfqDthY7eRC1jekhKdVJsYzQ
+<br><br>
 
 2. As a user, I want to be able to see all other modules associated with a module (prerequisites and/or preclusion modules), so that I can see what other modules will be affected by changes to one of them.
 
 [[screenshots/prereqpreclusion.png]]
 
 View link: https://drive.google.com/open?id=0B_XZfqDthY7eUkpDdllwNWlGUVU
+<br><br>
 
 3. As a user, I want to see how many students belong to a certain group, so that I know the student population’s distribution across the different groups.
 The criteria for such 'grouping' will be by:
@@ -119,6 +126,7 @@ The criteria for such 'grouping' will be by:
   [[screenshots/studentenrollmentinfo.PNG]]
 
   View link: https://drive.google.com/open?id=0B_c3EwcOyXsZNThjVzFYQVUtaFk
+<br><br>
 
 4. As a user, I want to see the list of modules which have been modified, so that the changes can be announced to students when publishing circulars for curriculum changes. The type of modifications include:
   * Changes in mounting
@@ -128,30 +136,35 @@ The criteria for such 'grouping' will be by:
 [[screenshots/modifiedmods.PNG]]
 
 View link: https://drive.google.com/open?id=0B_c3EwcOyXsZZzdhdnNDRDdBZVE
+<br><br>
 
 5. As a user, I want to see the maximum class size of a module for the current semester, so that I know whether I should adjust the quota or not.
 
 [[screenshots/modulemaxclasssize.png]]
 
 View link: https://drive.google.com/open?id=0B_XZfqDthY7eOEFDejQ3aVVYUU0
+<br><br>
 
 6. As a user, I want to set class quotas for modules in future semesters, so that I can compare the demand with the preset class quota.
 
 [[screenshots/editmounting.PNG]]
 
 View link: https://drive.google.com/open?id=0B_c3EwcOyXsZMS0tMGJpX0hpemM
+<br><br>
 
 7. As a user, I want to get a list of all students whose study planners include a modified module (changed or removed) and/or fail to meet prerequisite(s) for the modified module, so that I can notify them to change their plan.
 
 [[screenshots/studenttakingthismod.png]]
 
 View link: https://drive.google.com/open?id=0B_XZfqDthY7eaHdJdG1vLUJ0S28
+<br><br>
 
 8. As a user, I want to know which modules have more interested students than preset quota, so that I can decide if I want to open up more slots for that module.
 
 [[screenshots/oversubscribed.PNG]]
 
 View link: https://drive.google.com/open?id=0B_c3EwcOyXsZb2Q4X2g1djhGRlE
+<br><br>
 
 9. As a user, I want to be able to sort modules by some criteria, so that I can pay attention to different aspects for module planning.
 These criteria include:
@@ -170,12 +183,14 @@ These criteria include:
   [[screenshots/modulecodesort.png]]
 
   View link: https://drive.google.com/open?id=0B_XZfqDthY7eWnRtbDBhYjBpbm8
+<br><br>
 
 10. As a user, I want to be able to see modules usually taken together in the same semester so that I can figure out how to prevent class clashes for those modules.
 
 [[screenshots/overlappingmods.PNG]]
 
 View link: https://drive.google.com/open?id=0B_c3EwcOyXsZN0FkaGFJMnR5OVU
+<br><br>
 
 #### Security:
 1. As a user, I want to be able to create a user account, so that I can gain access to the system.
@@ -183,12 +198,14 @@ View link: https://drive.google.com/open?id=0B_c3EwcOyXsZN0FkaGFJMnR5OVU
 [[screenshots/register.png]]
 
 View link: https://drive.google.com/open?id=0B_XZfqDthY7eQkk4QkhydExfeVk
+<br><br>
 
 2. As a user, I want to be able to login to the system, so that I can access the system.
 
 [[screenshots/login.png]]
 
 View link: https://drive.google.com/open?id=0B_XZfqDthY7eNlFHMUZCNHhrbUE
+<br><br><br>
  
 ### Higher-level requirements (Good to have)
 
@@ -197,18 +214,21 @@ View link: https://drive.google.com/open?id=0B_XZfqDthY7eNlFHMUZCNHhrbUE
 [[screenshots/modulestakenbeforeothers.PNG]]
 
 View link: https://drive.google.com/open?id=0B_c3EwcOyXsZVUJXUDdMMlMzaFU
+<br><br>
 
 2. As a user, I want to see what modules students have taken before they go for internship, so that I can share these details with companies and they will know what to expect from students.
 
 [[screenshots/modulestakenbeforeinternship.PNG]]
 
 View link: https://drive.google.com/open?id=0B_c3EwcOyXsZMllGcDd1THdLTzA
+<br><br>
 
 3. As a user, I want to find pairs of modules that do not have any student that are planning to take both at the same semester, so that I know which modules can have classes scheduled at the same time.
 
 [[screenshots/non-overlappingmods.PNG]]
 
 View link: https://drive.google.com/open?id=0B_c3EwcOyXsZQnh6aFZ3UVdhRDA
+<br><br>
 
 4. As a user, I want to know the types (seniority, focus area) of students who plan to read a certain module during a certain semester.
 
@@ -219,18 +239,21 @@ View link: https://drive.google.com/open?id=0B_XZfqDthY7ea0RWUUJNWWt5dmM
 [[screenshots/studentenrollyearofstudy.png]]
 
 View link: https://drive.google.com/open?id=0B_XZfqDthY7eNDJicjg4RzhQZ1k
+<br><br>
 
 5. As a user, I want to see all modules with a specified class size, so that I know how to allocate venues for them.
 
 [[screenshots/specificclasssize.PNG]]
 
 View link: https://drive.google.com/open?id=0B_c3EwcOyXsZSmFoQktKeE96LUU
+<br><br>
 
 6. As a user, I want to mark modules as 'starred', so that I can easily access these modules whenever I want.
 
 [[screenshots/starredmods.PNG]]
 
 View link: https://drive.google.com/open?id=0B_c3EwcOyXsZYmdELS1SQmdVV2s
+<br><br>
 
 7. As a user, I want to be able to migrate mounting data when a new AY has arrived, so that the mounting data shown in the system is always with respect to the current AY and the next AY.
 
@@ -241,7 +264,7 @@ View link: https://drive.google.com/open?id=0B16vsMqHnVPxdzBIN2hxSGxtUnc
 [[screenshots/migration.png]]
 
 View link: https://drive.google.com/open?id=0B16vsMqHnVPxUnU1a3hEYldTaGc
-
+<br><br><br>
 
 ### Requirements for Future Development
 
