@@ -3,7 +3,7 @@
 ## Project Architecture
 [[images/Architecture Diagram.png]]
 
-View link: https://drive.google.com/open?id=0B3_4TQRv9s3SbkVYVlEwbHJjN0k
+View link: https://drive.google.com/open?id=0B3_4TQRv9s3SMXB2U2QxQVFTdHc
 
 ## ER Diagram
 [[images/ER Diagram.png]]
