@@ -1,5 +1,7 @@
 # USABILITY EVALUATIONS
-
+* [Heuristic Evaluation](#heuristic-evaluation)
+* [System Usability Scale](#sus-system-usability-scale)
+* [Think Aloud Protocol](#think-aloud-protocol)
 ## Heuristic Evaluation
 
 We used the 10 Neilsen’s Heuristics to evaluate our app, and obtained the following findings:
