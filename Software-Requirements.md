@@ -71,6 +71,11 @@ View link: https://drive.google.com/open?id=0B_c3EwcOyXsZclBEbVVsTUVPVEE
 
 View link: https://drive.google.com/open?id=0B_c3EwcOyXsZMS0tMGJpX0hpemM
 
+[[screenshots/editall.PNG]]
+
+View link: https://drive.google.com/open?id=0B16vsMqHnVPxMFFTVllnaUxsSkk
+
+
 4. As a user, I want to be able to restore a module to its original state, so that I can revert unfavorable changes to a module in the curriculum.
   * The following information of a module can be restored:
       * Mounting status
@@ -156,6 +161,10 @@ These criteria include:
 
     View link: https://drive.google.com/open?id=0B_XZfqDthY7eVVQ1LVM0UTFwazQ
 
+    [[screenshots/sortnumberofstudents.PNG]]
+
+    View link: https://drive.google.com/open?id=0B16vsMqHnVPxc0pLT2Y0eV9aa1U
+
   * Module code (lexicographical order)
 
   [[screenshots/modulecodesort.png]]
@@ -223,6 +232,17 @@ View link: https://drive.google.com/open?id=0B_c3EwcOyXsZSmFoQktKeE96LUU
 
 View link: https://drive.google.com/open?id=0B_c3EwcOyXsZYmdELS1SQmdVV2s
 
+7. As a user, I want to be able to migrate mounting data when a new AY has arrived, so that the mounting data shown in the system is always with respect to the current AY and the next AY.
+
+[[screenshots/ayhasended.PNG]]
+
+View link: https://drive.google.com/open?id=0B16vsMqHnVPxdzBIN2hxSGxtUnc
+
+[[screenshots/migration.PNG]]
+
+View link: https://drive.google.com/open?id=0B16vsMqHnVPxUnU1a3hEYldTaGc
+
+
 ### Requirements for Future Development
 
 1. As a user, I want to be able to reset my password, so that I can regain access to the system in case I forget it.
@@ -237,3 +257,9 @@ View link: https://drive.google.com/open?id=0B_c3EwcOyXsZYmdELS1SQmdVV2s
 These criteria include:
   * Focus area
   * Focus primary/elective
+
+6. As a user, I want to be able to import module data from excel file into the application, so that I can populate the database easily with the external data that I already have
+
+7. As a user, I want to be able to export module data from the application to an excel file, so that I can backup these data on my local storage.
+
+6. As a user, I want to be able to create or upload alternative mounting plans, so that I can compare student statistics for these mounting plans.
