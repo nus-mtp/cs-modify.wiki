@@ -4,8 +4,8 @@ We used **Apache Benchmark (AB)** to perform stress test on our application. The
 
 We created two scenarios for the stress test:
 
-1. **Only 1 user is using the application.** The user repeatedly access a certain page in the application, within a time span of 30 seconds.
-2. **3 users are using the application simultaneously.** All 3 users repeatedly access the same page in the application, within a time span of 30 seconds. We chose 3 as the number of users to test as the estimated number of module admins in SoC is 3.
+1. **Only 1 user is using the application.** The user repeatedly access a certain page in the application, within a time span of 20 seconds.
+2. **3 users are using the application simultaneously.** All 3 users repeatedly access the same page in the application, within a time span of 20 seconds. We chose 3 as the number of users to test as the estimated number of module admins in SoC is 3.
 
 To simulate the scenarios, we use AB to generate multiple requests to our application on Heroku. A typical command used to generate the requests look like the following:
 
@@ -15,7 +15,7 @@ ab -t 20 -c <number of users> -k -l -H "Accept-Encoding: gzip, deflate"
 ```
 
 Some notes on the AB command parameters:
-* `-t 20` specifies the duration of the stress test as 30 seconds
+* `-t 20` specifies the duration of the stress test as 20 seconds
 * `-c <number of users>` specify the number of clients that will be sending requests to the server concurrently. For the 2 scenarios, the number of users will be 1 and 3 respectively.
 * `-k` enables the HTTP KeepAlive feature, i.e., perform multiple requests within one HTTP session
 * `-l` tells AB to not report errors if the length of the responses is not constant (since our application’s pages are dynamic)
@@ -28,7 +28,7 @@ The results of the first stress test are shown below:
 
 **Scenario 1 (One user)**
 
-| Page URL                | Completed requests | Failed requests | Avg time per request (ms) |
+| Page URL                | Completed requests | Failed requests | Average time per request (ms) |
 | :----------------------:|:------------------:| :--------------:|:-------------------------:|
 | /login                  | 19                 | 0               |   1061.199                |
 | /                       | 12                 | 0               |   1397.671                |
@@ -46,7 +46,7 @@ For Scenario 1, the stress test passed with 0 failed requests. It can be seen th
 
 **Scenario 2 (Three users)**
 
-| Page URL                | Completed requests | Failed requests | Avg time per request (ms) |
+| Page URL                | Completed requests | Failed requests | Average time per request (ms) |
 | :----------------------:|:------------------:| :--------------:|:-------------------------:|
 | /login                  | 49                 | 0               |   1576.482                |
 | /                       | 52                 | 0               |   1392.202                |
@@ -72,7 +72,7 @@ A second stress test is conducted after the necessary improvements have been mad
 
 **Scenario 1 (One user)**
 
-| Page URL                | Completed requests | Failed requests | Avg time per request (ms) |
+| Page URL                | Completed requests | Failed requests | Average time per request (ms) |
 | :----------------------:|:------------------:| :--------------:|:-------------------------:|
 | /login                  | 18                 | 0               |   1112.213                |
 | /                       | 20                 | 0               |   1017.178                |
@@ -90,7 +90,7 @@ Once again, Scenario 1 passed with 0 failed requests.
 
 **Scenario 2 (Three users)**
 
-| Page URL                | Completed requests | Failed requests | Avg time per request (ms) |
+| Page URL                | Completed requests | Failed requests | Average time per request (ms) |
 | :----------------------:|:------------------:| :--------------:|:-------------------------:|
 | /login                  | 55                 | 0               |   1127.885                |
 | /                       | 57                 | 0               |   1064.374                |
