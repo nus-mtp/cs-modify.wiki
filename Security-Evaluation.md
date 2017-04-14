@@ -26,7 +26,15 @@ We then further scanned the application with spider scan (using ZAP) and subsequ
 
 ## Security Improvements
 
-We discovered that the “Application Error Disclosure” warning from above arises as our web application is currently running in debug mode. To resolve this, we have to disable the debug mode when we are deploying our application. For the “Format String Error” warning, we realised that input validation is only done at frontend side and it is absent in the backend side, therefore, we have added input validation to our backend code as well to resolve this.
+We discovered that the “Application Error Disclosure” warning from above arises as our web application is currently running in debug mode. To resolve this, we have to disable the debug mode when we are deploying our application.
+
+For the “Format String Error” warning, we realised that input validation is only done at frontend side and it is absent in the backend side, therefore, we have added input validation to our backend code as well to resolve this.
+
+We resolved the "Password Autocomplete" issue by setting the `autocomplete` attribute in the password input fields to `off`.
+
+We also resolved the "Cookie No HttpOnly Flag" issue by setting the `httponly` argument in the `setcookie()` function call to `True`.
+
+Lastly, we resolved all header-related security issues by adding explicit function calls to set the required header options in the `GET` method of all the page handler classes.
 
 ## Final Security Evaluation
 
