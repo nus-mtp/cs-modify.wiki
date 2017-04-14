@@ -40,4 +40,8 @@ As seen from the results above, we have resolved 2 medium priority warnings - "A
 
 The Path Traversal attack technique allows an attacker access to files, directories, and commands that potentially reside outside the web document root directory. An attacker may manipulate a URL in such a way that the web site will execute or reveal the contents of arbitrary files anywhere on the web server. 
 
-The suggested solution is to use a whitelist instead of blacklist for input validation, which is already currently employed by our team for the application. Another solution is to run our code using the lowest privileges that are required to accomplish the necessary tasks. We have realised that it is difficult to fix this problem on web.py, a framework used for this application.
+The suggested solution is to use a whitelist instead of blacklist for input validation, which is already currently employed by our team for the application. Another solution is to run our code using the lowest privileges that are required to accomplish the necessary tasks. We have realised that it is impossible to fix this problem on web.py, a framework used for this application. In order to fix this problem, we would require hosting the application on an apache server and then altering the .htaccess file. However, we are not using an apache server at the moment.
+
+It is also worth to note that running a spider scan and AJAX spider scan subsequently did not reveal any additional vulnerabilities.
+
+**Note: Our AJAX Spider Scan is run on Google Chrome and Mozilla Firefox web browsers, as our Non-Functional Requirement #2 requires our program to be run on either Google Chrome or Mozilla Firefox.**
