@@ -120,7 +120,56 @@ We used the 10 Neilsen’s Heuristics to evaluate our app, and obtained the foll
 
 ## SUS (System Usability Scale)
 
-(in progress~)
+### Background
+
+For this evaluation, participants were asked to picture themselves as module administrators, and were asked to perform the following tasks:
+
+1. Suppose you want to view information for a particular module.
+2. Suppose you want to change the quota for a module.
+3. Suppose you want to view next AY's mounting plan to see which modules are not mounted.
+4. Suppose some module mountings/quotas have changed, and you want to see which modules were modified.
+5. Suppose you want to find out which modules have too many students wanting to take them.
+6. Suppose you want to find out which modules clash with a particular module.
+7. Suppose you want to see which students are affected by a change in a module.
+
+We gathered 15 participants in total, and the average SUS score computed across all 15 participants was **56.25**. There were 3 users who gave a score of 70 and above, but the bulk of users gave a score of within 40 to 60.
+
+In this section, we will cover the key problems identified, our analysis on the results and possible propositions to improve the UI based on the results.
+
+### Key Problems Identified in SUS
+
+Based on the average SUS score computed, we conclude that our application was somewhat difficult to use, as it falls below the average of 68.
+
+There were 2 key issues raised by participants which, they felt, made the application somewhat difficult to use. These are:
+
+* Too many clicks required to navigate to certain options
+* Too many things to learn before easing into the application comfortably
+
+### Analysis of Results
+
+The principle that was used for designing the UI was to maintain modularity of functions, so that users would not feel too overwhelmed or burdened by having too many options presented to them when accessing certain pages.
+
+Additionally, due to the highly-intrinsic linkages of various actions performed by the user, we felt that the above-mentioned principle was all the more important to ensure that users do not be overwhelmed by an overload of information and options. For example, modifying a module could result in these changes propagating across several other pages like 'Oversubscribed Modules', 'Students Affected By Module Changes', 'View Mounting for Next AY', etc, and that it was not too feasible to show all these together at once.
+
+However, based on the SUS score and the issues identified, it appears that this principle we used for our UI design did not work out too well.
+
+### Possible Improvements to the UI
+
+With the issues raised by our participants in the SUS, we propose the following UI changes:
+
+* Having a user guide present within the application itself.
+
+This will allow users to familiarize themselves with the application system before they proceed with actually using it. This would ensure that they would not need to explore the application extensively just to figure out how to use it from the very beginning.
+
+* Re-grouping of certain functions
+
+The key issue of too many clicks required to navigate to certain options largely stem from where the 'Edit Module' function can be accessed from, since it is a frequently-accessed option. Currently, users will mainly navigate to a particular module view before they see the option to edit it, which proves to be cumbersome to them. Furthermore, they cannot use the 'Edit All Mountings and Quotas' function if they only want to edit general module information.
+
+We can improve this by 2 possible implementations to make the 'Edit Module' function accessible with lesser clicks:
+1. Making the 'Edit' function available alongside each module entry shown in the 'Module Information' page
+2. Re-group this function together with the 'View Specific Module' by extracting it out from the 'Actions' drop-down menu and making it explicitly accessible
+
+**In general, what we propose is to consider re-grouping certain functions together for any pages that may be affected, since the navigation issue may not apply to just the 'Edit Module' function alone.**
 
 ## Think Aloud Protocol
 
