@@ -27,7 +27,7 @@ We used the 10 Neilsen’s Heuristics to evaluate our app, and obtained the foll
 
 |           What needed improvement      |              Fixes proposed/implemented              |
 | -------------------------------------- | ---------------------------------------------------- |
-| The meaning of some namings/fields should be made more obvious to users (e.g. users may not understand clearly what is ‘fixed mounting’) | We added an info icon where required, that will show a tooltip that display more information when user hovers cursor over the icon. |
+| The meaning of some namings/fields should be made more obvious to users (e.g. users may not understand clearly what is ‘fixed mounting’) | We added info icons where required, that will show a tooltip that display more information when user hovers cursor over the icon. |
 | Some terms used in the app should be made more relatable to module-planning context. (e.g. using ‘Count’ to represent number of students) | We renamed terms to those that are clearer/more relatable (e.g. renaming from ‘Count’ to ‘Number of students taking module’ for table columns that display number of students taking a module) |
 
 ### User control and freedom
@@ -51,7 +51,7 @@ We used the 10 Neilsen’s Heuristics to evaluate our app, and obtained the foll
 |           What needed improvement      |              Fixes proposed/implemented              |
 | -------------------------------------- | ---------------------------------------------------- |
 |Button labels for some buttons should be made clearer to distinguish their functions from the others better. (e.g. ‘Edit Module’ and ‘Edit Mounting’ labels may be confusing, because ‘Edit Module’ implicitly implies that any part of a module can be edited) | We renamed the button labels where necessary.|
-|The namings of headers/links/labels in pages should match across the app. (e.g. ‘Overlapping Modules’ and ‘Modules Usually Taken Together’ are the same function, but these functions appear as different names in different sections in the app) | We renamed inconsistent page headers/links/labels in the affected pages.|
+|The names of headers/links/labels in pages should match across the app. (e.g. ‘Overlapping Modules’ and ‘Modules Usually Taken Together’ are the same function, but these functions appear as different names in different sections in the app) | We renamed inconsistent page headers/links/labels in the affected pages.|
 
 ### Error prevention
 
