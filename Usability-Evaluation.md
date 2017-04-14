@@ -163,11 +163,13 @@ This will allow users to familiarize themselves with the application system befo
 
 * Re-grouping of certain functions
 
-The key issue of too many clicks required to navigate to certain options largely stem from where the 'Edit Module' function can be accessed from, since it is a frequently-accessed option. Currently, users will mainly navigate to a particular module view before they see the option to edit it, which proves to be cumbersome to them. Furthermore, they cannot use the 'Edit All Mountings and Quotas' function if they only want to edit general module information.
+The key issue of too many clicks required to navigate to certain options largely stem from where the functions for editing module information can be accessed from, since these are frequently-accessed options.
 
-We can improve this by 2 possible implementations to make the 'Edit Module' function accessible with lesser clicks:
+Currently, users will mainly navigate to a particular module view before they see the option to edit its information, which proves to be cumbersome to them. Furthermore, they cannot use the 'Edit All Mountings and Quotas' function if they only want to edit general module information. Finally, users may not be immediately aware of the 'Edit All Mountings and Quotas' function that allows users to edit multiple module's mounting and quota.
+
+We can improve this by 2 possible implementations to make the functions for editing module information accessible with lesser clicks:
 1. Making the 'Edit' function available alongside each module entry shown in the 'Module Information' page
-2. Re-group this function together with the 'View Specific Module' by extracting it out from the 'Actions' drop-down menu and making it explicitly accessible
+2. Extracting these functions out from the 'Actions' drop-down menu and making them explicitly accessible in the 'View Module' pages
 
 **In general, what we propose is to consider re-grouping certain functions together for any pages that may be affected, since the navigation issue may not apply to just the 'Edit Module' function alone.**
 
