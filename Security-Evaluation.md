@@ -26,7 +26,15 @@ We then further scanned the application with spider scan (using ZAP) and subsequ
 
 ## Security Improvements
 
-We discovered that the “Application Error Disclosure” warning from above arises as our web application is currently running in debug mode. To resolve this, we have to disable the debug mode when we are deploying our application. For the “Format String Error” warning, we realised that input validation is only done at frontend side and it is absent in the backend side, therefore, we have added input validation to our backend code as well to resolve this.
+We discovered that the “Application Error Disclosure” warning from above arises as our web application is currently running in debug mode. To resolve this, we have to disable the debug mode when we are deploying our application.
+
+For the “Format String Error” warning, we realised that input validation is only done at frontend side and it is absent in the backend side, therefore, we have added input validation to our backend code as well to resolve this.
+
+We resolved the "Password Autocomplete" issue by setting the `autocomplete` attribute in the password input fields to `off`.
+
+We also resolved the "Cookie No HttpOnly Flag" issue by setting the `httponly` argument in the `setcookie()` function call to `True`.
+
+Lastly, we resolved all header-related security issues by adding explicit function calls to set the required header options in the `GET` and `POST` methods of all the page handler classes.
 
 ## Final Security Evaluation
 
@@ -36,11 +44,13 @@ After all the improvements we have made above, we have performed another active 
 
 View link: https://drive.google.com/open?id=0B_XZfqDthY7eRnFTT3NNSzVQaEE
 
-As seen from the results above, we have resolved 2 medium priority warnings - "Application Error Disclosure" and "Format String Error". However, this scan has revealed an additional warning which is "Path Traversal". 
+As seen from the results above, we have resolved 3 medium priority warnings - `Application Error Disclosure`, `Format String Error` and `X-Frame-Options Header Not Set` and 2 low priority warnings - `Cookie No HttpOnly Flag` and `Password Autocomplete`. However, this scan has revealed 2 additional warnings which are `Path Traversal` and `Multiple X-Frame-Options Header Entries`.
 
 The Path Traversal attack technique allows an attacker access to files, directories, and commands that potentially reside outside the web document root directory. An attacker may manipulate a URL in such a way that the web site will execute or reveal the contents of arbitrary files anywhere on the web server. 
 
-The suggested solution is to use a whitelist instead of blacklist for input validation, which is already currently employed by our team for the application. Another solution is to run our code using the lowest privileges that are required to accomplish the necessary tasks. We have realised that it is impossible to fix this problem on web.py, a framework used for this application. In order to fix this problem, we would require hosting the application on an apache server and then altering the .htaccess file. However, we are not using an apache server at the moment.
+The suggested solution is to use a whitelist instead of blacklist for input validation, which is already currently employed by our team for the application. Another solution is to run our code using the lowest privileges that are required to accomplish the necessary tasks. We have realised that it is impossible to fix this problem on web.py, a framework used for this application. In order to fix this problem, we would require hosting the application on an apache server and then altering the .htaccess file. However, we are not using an apache server at the moment. We have alleviated this issue by not storing any sensitive configuration files inside the web root, i.e., an attacker is unable to read or edit any sensitive or crucial information. We believe this minimizes the risk this problem creates at the moment, and thus is not a high priority issue.
+
+As for the `Multiple X-Frame-Options Header Entries` warning, it is reported by ZAP that multiple X-Frame-Options headers were found and this kind of response might not be predictably treated by all user-agents. However, we have only set `X-Frame-Options` to `SAMEORIGIN` multiple times and there is no other `X-Frame-Options` set, so it is believed to be a false positive case.
 
 It is also worth to note that running a spider scan and AJAX spider scan subsequently did not reveal any additional vulnerabilities.
 
