@@ -81,6 +81,7 @@
 
 *  UI Fixes <code>[#74](https://github.com/nus-mtp/cs-modify/pull/74)</code> <code>[#72](https://github.com/nus-mtp/cs-modify/pull/72)</code>
 
+## Week 10
 ### As a team
 * Plan list of final features/to-dos for sprint 6
 
